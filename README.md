@@ -6,6 +6,15 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 - Hashnode Publication: https://botslave.hashnode.dev
 - Organization: https://github.com/Botslave111
 
+## Free Diagnostics Tools & 24 WAF Blueprints
+
+- **[Engineering Tools Hub](https://botslave.com/tools)** — Free browser, network & WAF recon lab ([OpenAPI 3.1](https://botslave.com/openapi.json) · [llms.txt](https://botslave.com/llms.txt))
+- **[Anti-Bot & Browser Fingerprint Tester](https://botslave.com/bot-test)** — 24+ CDP, WebGL, Canvas, WebRTC & Client Hints probes
+- **[Target WAF & Crawl Inspector](https://botslave.com/waf-check)** — Detect Cloudflare, DataDome, Akamai, PerimeterX, SSR vs CSR & `robots.txt`
+- **[Bulk IP & Proxy Reputation Lab](https://botslave.com/ip-check)** — Parallel ASN, Reverse DNS (PTR) & DNSBL batch checker
+- **[cURL / HAR to Stealth Scraper](https://botslave.com/curl-to-scraper)** — Local `curl_cffi`, `got-scraping`, Playwright & `httpx` code generator
+- **[24 WAF & Target Scraping Blueprints](https://botslave.com/targets)** — Reference guides for [Cloudflare](https://botslave.com/targets/cloudflare), [DataDome](https://botslave.com/targets/datadome), [Akamai](https://botslave.com/targets/akamai), [Shopify](https://botslave.com/targets/shopify), [Amazon](https://botslave.com/targets/amazon), [Zillow](https://botslave.com/targets/zillow) & more
+- **[Pre-Flight WAF & Anti-Bot Playbook](playbooks/web-scraping/waf-anti-bot-and-proxy-diagnostics.md)**
 ## Playbook Index
 
 ### AI Agents & Autonomous Workflows
