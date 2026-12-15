@@ -1,3 +1,9 @@
+---
+title: "5 Event-Driven Pipeline Failure Modes and How to Fix Them"
+description: "Prevent duplicates, out-of-order events, poison messages, schema breaks, and unreplayable logs with idempotency keys, state machines, and a checklist."
+canonical_url: "https://botslave.com/blog/event-driven-pipeline-failure-modes"
+---
+
 # 5 Event-Driven Pipeline Failure Modes and How to Fix Them
 
 > **Category:** Systems design · **Area:** `data-pipelines` · **Published:** 2026-10-26T07:30:17.734Z  
