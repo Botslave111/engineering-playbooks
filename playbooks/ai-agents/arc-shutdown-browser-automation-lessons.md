@@ -1,17 +1,17 @@
 ---
-title: "Why Arc Browser Is Shutting Down: Automation Migration Guide"
-description: "Arc stopped development in 2025 for Dia and shuts down Dec 22, 2026. Target the Chromium engine, keep sessions portable, and survive browser sunsets."
+title: "Why Arc Browser Is Shutting Down (Deprecated): Sunset Dates & Migration Guide"
+description: "Why The Browser Company deprecated Arc for Dia ahead of the Dec 22, 2026 shutdown—plus how to migrate Chromium sessions, profiles, and browser automation."
 canonical_url: "https://botslave.com/blog/arc-shutdown-browser-automation-lessons"
 ---
 
-# Why Arc Browser Is Shutting Down: Automation Migration Guide
+# Why Arc Browser Is Shutting Down (Deprecated): Sunset Dates & Migration Guide
 
 > **Category:** Browser automation · **Area:** `ai-agents` · **Published:** 2026-10-26T07:29:12.367Z  
-> **Full Technical Research:** [Why Arc Browser Is Shutting Down: Automation Migration Guide](https://botslave.com/blog/arc-shutdown-browser-automation-lessons)
+> **Full Technical Research:** [Why Arc Browser Is Shutting Down (Deprecated): Sunset Dates & Migration Guide](https://botslave.com/blog/arc-shutdown-browser-automation-lessons)
 
 ## Summary
 
-Arc stopped development in 2025 for Dia and shuts down Dec 22, 2026. Target the Chromium engine, keep sessions portable, and survive browser sunsets.
+Why The Browser Company deprecated Arc for Dia ahead of the Dec 22, 2026 shutdown—plus how to migrate Chromium sessions, profiles, and browser automation.
 
 ## Operational Checklist & Key Takeaways
 
@@ -69,7 +69,7 @@ await page.waitForSelector('[data-testid="user-menu"]', { timeout: 15000 });
 
 ## Full Analysis
 
-Read the complete write-up with benchmarks, failure modes, and references: [Why Arc Browser Is Shutting Down: Automation Migration Guide](https://botslave.com/blog/arc-shutdown-browser-automation-lessons).
+Read the complete write-up with benchmarks, failure modes, and references: [Why Arc Browser Is Shutting Down (Deprecated): Sunset Dates & Migration Guide](https://botslave.com/blog/arc-shutdown-browser-automation-lessons).
 
 ---
 *Maintained by [Botslave Engineering](https://botslave.com).*
