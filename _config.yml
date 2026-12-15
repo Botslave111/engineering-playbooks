@@ -1,0 +1,6 @@
+title: Botslave Engineering Playbooks
+description: Production web scraping, anti-bot architecture, AI agent guardrails, and data pipeline playbooks from Botslave.
+url: "https://botslave111.github.io"
+baseurl: "/engineering-playbooks"
+plugins:
+  - jekyll-seo-tag
