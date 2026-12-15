@@ -1,3 +1,9 @@
+---
+title: "Product Data Quality Monitoring: Detect Missing, Stale and Incorrect Records"
+description: "Monitor product data for missing fields, stale observations and silent extraction errors with a practical review and escalation workflow."
+canonical_url: "https://botslave.com/blog/product-data-quality-monitoring"
+---
+
 # Product Data Quality Monitoring: Detect Missing, Stale and Incorrect Records
 
 > **Category:** Automation · **Area:** `data-pipelines` · **Published:** 2026-10-29T03:01:54.298Z  
