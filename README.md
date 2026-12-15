@@ -16,6 +16,12 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 |---|---|
 | [Why Arc Browser Is Shutting Down (Deprecated): Sunset Dates & Migration Guide](playbooks/ai-agents/arc-shutdown-browser-automation-lessons.md) | [Read on botslave.com](https://botslave.com/blog/arc-shutdown-browser-automation-lessons) |
 
+### Business Process Automation
+
+| Playbook | Full Research |
+|---|---|
+| [CVE Remediation Workflow Automation: From Scanner Output to Verified Closure](playbooks/business-automation/cve-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-workflow-automation) |
+
 ### Data Pipelines & API Reliability
 
 | Playbook | Full Research |
@@ -27,6 +33,9 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Product Data Extraction Accuracy: Field-Level Test Plan](playbooks/web-scraping/product-data-extraction-accuracy-test.md) | [Read on botslave.com](https://botslave.com/blog/product-data-extraction-accuracy-test) |
+| [Why Your Crawler Returns 200 and Still Loses Data: A Buyer's Acceptance Checklist](playbooks/web-scraping/crawler-silent-data-loss-acceptance-checklist.md) | [Read on botslave.com](https://botslave.com/blog/crawler-silent-data-loss-acceptance-checklist) |
+| [Incremental Product Data Collection: Detect Changes Without Losing Freshness](playbooks/web-scraping/incremental-product-data-change-detection.md) | [Read on botslave.com](https://botslave.com/blog/incremental-product-data-change-detection) |
 | [Product Data Cost per Usable Record: Build vs Buy Rate-Card Guide](playbooks/web-scraping/product-data-cost-per-usable-record.md) | [Read on botslave.com](https://botslave.com/blog/product-data-cost-per-usable-record) |
 
 ---
