@@ -1,3 +1,9 @@
+---
+title: "Why Arc Browser Is Shutting Down: Automation Migration Guide"
+description: "Arc stopped development in 2025 for Dia and shuts down Dec 22, 2026. Target the Chromium engine, keep sessions portable, and survive browser sunsets."
+canonical_url: "https://botslave.com/blog/arc-shutdown-browser-automation-lessons"
+---
+
 # Why Arc Browser Is Shutting Down: Automation Migration Guide
 
 > **Category:** Browser automation · **Area:** `ai-agents` · **Published:** 2026-10-26T07:29:12.367Z  
