@@ -1,17 +1,17 @@
 ---
-title: "5 Event-Driven Pipeline Failure Modes and How to Fix Them"
-description: "Prevent duplicates, out-of-order events, poison messages, schema breaks, and unreplayable logs with idempotency keys, state machines, and a checklist."
+title: "5 Event-Driven Data Pipeline Failure Modes (and How to Fix Them)"
+description: "Fix duplicate events, out-of-order delivery, poison messages, schema breaks, and unreplayable logs with idempotency keys, DLQs, and a production checklist."
 canonical_url: "https://botslave.com/blog/event-driven-pipeline-failure-modes"
 ---
 
-# 5 Event-Driven Pipeline Failure Modes and How to Fix Them
+# 5 Event-Driven Data Pipeline Failure Modes (and How to Fix Them)
 
 > **Category:** Systems design · **Area:** `data-pipelines` · **Published:** 2026-10-26T07:30:17.734Z  
-> **Full Technical Research:** [5 Event-Driven Pipeline Failure Modes and How to Fix Them](https://botslave.com/blog/event-driven-pipeline-failure-modes)
+> **Full Technical Research:** [5 Event-Driven Data Pipeline Failure Modes (and How to Fix Them)](https://botslave.com/blog/event-driven-pipeline-failure-modes)
 
 ## Summary
 
-Prevent duplicates, out-of-order events, poison messages, schema breaks, and unreplayable logs with idempotency keys, state machines, and a checklist.
+Fix duplicate events, out-of-order delivery, poison messages, schema breaks, and unreplayable logs with idempotency keys, DLQs, and a production checklist.
 
 ## Operational Checklist & Key Takeaways
 
@@ -73,7 +73,7 @@ def retry_with_backoff(attempt, base_seconds=1.0, cap_seconds=300.0):
 
 ## Full Analysis
 
-Read the complete write-up with benchmarks, failure modes, and references: [5 Event-Driven Pipeline Failure Modes and How to Fix Them](https://botslave.com/blog/event-driven-pipeline-failure-modes).
+Read the complete write-up with benchmarks, failure modes, and references: [5 Event-Driven Data Pipeline Failure Modes (and How to Fix Them)](https://botslave.com/blog/event-driven-pipeline-failure-modes).
 
 ---
 *Maintained by [Botslave Engineering](https://botslave.com).*
