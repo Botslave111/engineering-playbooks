@@ -20,6 +20,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Package Remediation Workflow: Automate Safe Upgrades](playbooks/business-automation/package-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/package-remediation-workflow-automation) |
 | [CVE Remediation Workflow Automation: From Scanner Output to Verified Closure](playbooks/business-automation/cve-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-workflow-automation) |
 
 ### Data Pipelines & API Reliability
@@ -33,6 +34,9 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Daily Product Data Refresh: What the Request Budget Actually Covers](playbooks/web-scraping/daily-product-data-refresh-request-budget.md) | [Read on botslave.com](https://botslave.com/blog/daily-product-data-refresh-request-budget) |
+| [Pre-Pilot Crawl Audit: Policy Text vs Observed Enforcement](playbooks/web-scraping/pre-pilot-crawl-permission-audit.md) | [Read on botslave.com](https://botslave.com/blog/pre-pilot-crawl-permission-audit) |
+| [Catalog Crawl Redirects: Identity, Coverage and Acceptance](playbooks/web-scraping/catalog-crawl-redirects-identity-coverage.md) | [Read on botslave.com](https://botslave.com/blog/catalog-crawl-redirects-identity-coverage) |
 | [Product Data Extraction Accuracy: Field-Level Test Plan](playbooks/web-scraping/product-data-extraction-accuracy-test.md) | [Read on botslave.com](https://botslave.com/blog/product-data-extraction-accuracy-test) |
 | [Why Your Crawler Returns 200 and Still Loses Data: A Buyer's Acceptance Checklist](playbooks/web-scraping/crawler-silent-data-loss-acceptance-checklist.md) | [Read on botslave.com](https://botslave.com/blog/crawler-silent-data-loss-acceptance-checklist) |
 | [Incremental Product Data Collection: Detect Changes Without Losing Freshness](playbooks/web-scraping/incremental-product-data-change-detection.md) | [Read on botslave.com](https://botslave.com/blog/incremental-product-data-change-detection) |
