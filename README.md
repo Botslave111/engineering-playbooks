@@ -27,6 +27,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Data Pipeline Platforms: API Connectivity Decision Test](playbooks/data-pipelines/data-pipeline-platforms-api-connectivity.md) | [Read on botslave.com](https://botslave.com/blog/data-pipeline-platforms-api-connectivity) |
+| [Field-Level Freshness Contracts for Crawled Data](playbooks/data-pipelines/field-level-freshness-contracts-crawled-data.md) | [Read on botslave.com](https://botslave.com/blog/field-level-freshness-contracts-crawled-data) |
 | [Product Data Quality Monitoring: Detect Missing, Stale and Incorrect Records](playbooks/data-pipelines/product-data-quality-monitoring.md) | [Read on botslave.com](https://botslave.com/blog/product-data-quality-monitoring) |
 | [5 Event-Driven Data Pipeline Failure Modes (and How to Fix Them)](playbooks/data-pipelines/event-driven-pipeline-failure-modes.md) | [Read on botslave.com](https://botslave.com/blog/event-driven-pipeline-failure-modes) |
 
@@ -34,6 +36,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Same URL, Different Price: What Your Catalog Crawl Must Prove](playbooks/web-scraping/catalog-crawl-price-consistency-test.md) | [Read on botslave.com](https://botslave.com/blog/catalog-crawl-price-consistency-test) |
+| [Shared Egress IPs: Why Your Crawler Gets 429s and How to Prove It](playbooks/web-scraping/shared-egress-ip-crawler-429-attribution.md) | [Read on botslave.com](https://botslave.com/blog/shared-egress-ip-crawler-429-attribution) |
 | [Daily Product Data Refresh: What the Request Budget Actually Covers](playbooks/web-scraping/daily-product-data-refresh-request-budget.md) | [Read on botslave.com](https://botslave.com/blog/daily-product-data-refresh-request-budget) |
 | [Pre-Pilot Crawl Audit: Policy Text vs Observed Enforcement](playbooks/web-scraping/pre-pilot-crawl-permission-audit.md) | [Read on botslave.com](https://botslave.com/blog/pre-pilot-crawl-permission-audit) |
 | [Catalog Crawl Redirects: Identity, Coverage and Acceptance](playbooks/web-scraping/catalog-crawl-redirects-identity-coverage.md) | [Read on botslave.com](https://botslave.com/blog/catalog-crawl-redirects-identity-coverage) |
