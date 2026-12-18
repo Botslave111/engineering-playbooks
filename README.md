@@ -14,12 +14,16 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Rule, Parser or LLM: Choosing the Route for a Repeated Data Task](playbooks/ai-agents/rule-parser-or-llm-data-task-route.md) | [Read on botslave.com](https://botslave.com/blog/rule-parser-or-llm-data-task-route) |
+| [Custom AI Agent Development Services: Cost and Process Guide](playbooks/ai-agents/custom-ai-agent-development-services.md) | [Read on botslave.com](https://botslave.com/blog/custom-ai-agent-development-services) |
+| [Git for AI Agent Teams: Branching, Review and Provenance When Most Commits Aren't Human](playbooks/ai-agents/git-for-ai-agent-teams.md) | [Read on botslave.com](https://botslave.com/blog/git-for-ai-agent-teams) |
 | [Why Arc Browser Is Shutting Down (Deprecated): Sunset Dates & Migration Guide](playbooks/ai-agents/arc-shutdown-browser-automation-lessons.md) | [Read on botslave.com](https://botslave.com/blog/arc-shutdown-browser-automation-lessons) |
 
 ### Business Process Automation
 
 | Playbook | Full Research |
 |---|---|
+| [Supplier Price List Automation: Validate Before the Catalog Update](playbooks/business-automation/supplier-price-list-automation-ingestion-controls.md) | [Read on botslave.com](https://botslave.com/blog/supplier-price-list-automation-ingestion-controls) |
 | [Package Remediation Workflow: Automate Safe Upgrades](playbooks/business-automation/package-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/package-remediation-workflow-automation) |
 | [CVE Remediation Workflow Automation: From Scanner Output to Verified Closure](playbooks/business-automation/cve-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-workflow-automation) |
 
