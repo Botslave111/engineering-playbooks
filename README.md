@@ -14,6 +14,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [CVE Remediation Agents: Prove the Patch Fixed the CVE Before You Merge](playbooks/ai-agents/cve-remediation-agent-patch-verification.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-agent-patch-verification) |
+| [AI Agent Prompt Injection: Testing Untrusted Content Before Tool Access](playbooks/ai-agents/ai-agent-prompt-injection-acceptance-test.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test) |
 | [Rule, Parser or LLM: Choosing the Route for a Repeated Data Task](playbooks/ai-agents/rule-parser-or-llm-data-task-route.md) | [Read on botslave.com](https://botslave.com/blog/rule-parser-or-llm-data-task-route) |
 | [Custom AI Agent Development Services: Cost and Process Guide](playbooks/ai-agents/custom-ai-agent-development-services.md) | [Read on botslave.com](https://botslave.com/blog/custom-ai-agent-development-services) |
 | [Git for AI Agent Teams: Branching, Review and Provenance When Most Commits Aren't Human](playbooks/ai-agents/git-for-ai-agent-teams.md) | [Read on botslave.com](https://botslave.com/blog/git-for-ai-agent-teams) |
@@ -23,6 +25,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Re-Running a Workflow After an Outage: Which Steps Are Safe to Replay](playbooks/business-automation/rerun-workflow-after-outage-safe-steps.md) | [Read on botslave.com](https://botslave.com/blog/rerun-workflow-after-outage-safe-steps) |
+| [Dark Software Factories: What Runs Lights-Out and What Breaks Without a Human in the Loop](playbooks/business-automation/dark-software-factories-lights-out.md) | [Read on botslave.com](https://botslave.com/blog/dark-software-factories-lights-out) |
 | [Supplier Price List Automation: Validate Before the Catalog Update](playbooks/business-automation/supplier-price-list-automation-ingestion-controls.md) | [Read on botslave.com](https://botslave.com/blog/supplier-price-list-automation-ingestion-controls) |
 | [Package Remediation Workflow: Automate Safe Upgrades](playbooks/business-automation/package-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/package-remediation-workflow-automation) |
 | [CVE Remediation Workflow Automation: From Scanner Output to Verified Closure](playbooks/business-automation/cve-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-workflow-automation) |
@@ -48,7 +52,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 | [Product Data Extraction Accuracy: Field-Level Test Plan](playbooks/web-scraping/product-data-extraction-accuracy-test.md) | [Read on botslave.com](https://botslave.com/blog/product-data-extraction-accuracy-test) |
 | [Why Your Crawler Returns 200 and Still Loses Data: A Buyer's Acceptance Checklist](playbooks/web-scraping/crawler-silent-data-loss-acceptance-checklist.md) | [Read on botslave.com](https://botslave.com/blog/crawler-silent-data-loss-acceptance-checklist) |
 | [Incremental Product Data Collection: Detect Changes Without Losing Freshness](playbooks/web-scraping/incremental-product-data-change-detection.md) | [Read on botslave.com](https://botslave.com/blog/incremental-product-data-change-detection) |
-| [Product Data Cost per Usable Record: Build vs Buy Rate-Card Guide](playbooks/web-scraping/product-data-cost-per-usable-record.md) | [Read on botslave.com](https://botslave.com/blog/product-data-cost-per-usable-record) |
+| [Product Data Cost per Usable Record: Build vs Buy Worksheet](playbooks/web-scraping/product-data-cost-per-usable-record.md) | [Read on botslave.com](https://botslave.com/blog/product-data-cost-per-usable-record) |
 
 ---
 *Auto-synced from [botslave.com/blog](https://botslave.com/blog).*
