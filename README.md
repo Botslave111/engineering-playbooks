@@ -14,6 +14,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [AI Agent Audit Trail: Prove What the Agent Did and Who Approved It](playbooks/ai-agents/ai-agent-audit-trail.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-audit-trail) |
+| [AI Agent Least Privilege: Scoped Credentials for Portal Access](playbooks/ai-agents/ai-agent-least-privilege-scoped-credentials.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-least-privilege-scoped-credentials) |
 | [CVE Remediation Agents: Prove the Patch Fixed the CVE Before You Merge](playbooks/ai-agents/cve-remediation-agent-patch-verification.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-agent-patch-verification) |
 | [AI Agent Prompt Injection: Testing Untrusted Content Before Tool Access](playbooks/ai-agents/ai-agent-prompt-injection-acceptance-test.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test) |
 | [Rule, Parser or LLM: Choosing the Route for a Repeated Data Task](playbooks/ai-agents/rule-parser-or-llm-data-task-route.md) | [Read on botslave.com](https://botslave.com/blog/rule-parser-or-llm-data-task-route) |
@@ -25,6 +27,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Business Automation at Peak Volume: Backlog, Priority and What It Drops First](playbooks/business-automation/business-automation-peak-volume-backlog-control.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-peak-volume-backlog-control) |
 | [Re-Running a Workflow After an Outage: Which Steps Are Safe to Replay](playbooks/business-automation/rerun-workflow-after-outage-safe-steps.md) | [Read on botslave.com](https://botslave.com/blog/rerun-workflow-after-outage-safe-steps) |
 | [Dark Software Factories: What Runs Lights-Out and What Breaks Without a Human in the Loop](playbooks/business-automation/dark-software-factories-lights-out.md) | [Read on botslave.com](https://botslave.com/blog/dark-software-factories-lights-out) |
 | [Supplier Price List Automation: Validate Before the Catalog Update](playbooks/business-automation/supplier-price-list-automation-ingestion-controls.md) | [Read on botslave.com](https://botslave.com/blog/supplier-price-list-automation-ingestion-controls) |
@@ -35,6 +38,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Deleted Upstream, Still Live Downstream: Proving a Product Was Retired](playbooks/data-pipelines/deleted-upstream-still-live-downstream.md) | [Read on botslave.com](https://botslave.com/blog/deleted-upstream-still-live-downstream) |
 | [Data Pipeline Platforms: API Connectivity Decision Test](playbooks/data-pipelines/data-pipeline-platforms-api-connectivity.md) | [Read on botslave.com](https://botslave.com/blog/data-pipeline-platforms-api-connectivity) |
 | [Field-Level Freshness Contracts for Crawled Data](playbooks/data-pipelines/field-level-freshness-contracts-crawled-data.md) | [Read on botslave.com](https://botslave.com/blog/field-level-freshness-contracts-crawled-data) |
 | [Product Data Quality Monitoring: Detect Missing, Stale and Incorrect Records](playbooks/data-pipelines/product-data-quality-monitoring.md) | [Read on botslave.com](https://botslave.com/blog/product-data-quality-monitoring) |
