@@ -14,6 +14,9 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Removing a Human Gate: What Evidence an Agent Action Class Needs](playbooks/ai-agents/ai-agent-human-gate-removal-evidence.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-human-gate-removal-evidence) |
+| [Automated CVE Remediation at Scale: The Context Pack for Batch Patching](playbooks/ai-agents/cve-remediation-agent-context-pack.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-agent-context-pack) |
+| [AI Agent Cost per Run: A Step Limit Is Not a Spend Limit](playbooks/ai-agents/ai-agent-cost-per-run-step-limit.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-cost-per-run-step-limit) |
 | [AI Agent Audit Trail: Prove What the Agent Did and Who Approved It](playbooks/ai-agents/ai-agent-audit-trail.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-audit-trail) |
 | [AI Agent Least Privilege: Scoped Credentials for Portal Access](playbooks/ai-agents/ai-agent-least-privilege-scoped-credentials.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-least-privilege-scoped-credentials) |
 | [CVE Remediation Agents: Prove the Patch Fixed the CVE Before You Merge](playbooks/ai-agents/cve-remediation-agent-patch-verification.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-agent-patch-verification) |
@@ -27,6 +30,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Which Task to Automate First: An Intake Triage Scorecard](playbooks/business-automation/which-task-to-automate-first.md) | [Read on botslave.com](https://botslave.com/blog/which-task-to-automate-first) |
 | [Business Automation at Peak Volume: Backlog, Priority and What It Drops First](playbooks/business-automation/business-automation-peak-volume-backlog-control.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-peak-volume-backlog-control) |
 | [Re-Running a Workflow After an Outage: Which Steps Are Safe to Replay](playbooks/business-automation/rerun-workflow-after-outage-safe-steps.md) | [Read on botslave.com](https://botslave.com/blog/rerun-workflow-after-outage-safe-steps) |
 | [Dark Software Factories: What Runs Lights-Out and What Breaks Without a Human in the Loop](playbooks/business-automation/dark-software-factories-lights-out.md) | [Read on botslave.com](https://botslave.com/blog/dark-software-factories-lights-out) |
