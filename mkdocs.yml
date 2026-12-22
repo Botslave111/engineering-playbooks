@@ -1,0 +1,6 @@
+site_name: Botslave Engineering Playbooks
+site_url: https://botslave-playbooks.readthedocs.io/en/latest/
+site_description: Production web scraping, anti-bot architecture, AI agent guardrails, and data pipeline playbooks from Botslave.
+docs_dir: playbooks
+theme:
+  name: readthedocs
