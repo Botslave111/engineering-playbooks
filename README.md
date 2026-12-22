@@ -14,6 +14,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Your Browser History Is a Dataset: Build a Local, Private Bookmark Brain with a Local LLM](playbooks/ai-agents/local-llm-browser-history-bookmark-system.md) | [Read on botslave.com](https://botslave.com/blog/local-llm-browser-history-bookmark-system) |
 | [Removing a Human Gate: What Evidence an Agent Action Class Needs](playbooks/ai-agents/ai-agent-human-gate-removal-evidence.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-human-gate-removal-evidence) |
 | [Automated CVE Remediation at Scale: The Context Pack for Batch Patching](playbooks/ai-agents/cve-remediation-agent-context-pack.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-agent-context-pack) |
 | [AI Agent Cost per Run: A Step Limit Is Not a Spend Limit](playbooks/ai-agents/ai-agent-cost-per-run-step-limit.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-cost-per-run-step-limit) |
@@ -30,6 +31,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Process Drift After Go-Live: Which Steps Still Reach the Automation](playbooks/business-automation/process-drift-step-coverage-register.md) | [Read on botslave.com](https://botslave.com/blog/process-drift-step-coverage-register) |
 | [Which Task to Automate First: An Intake Triage Scorecard](playbooks/business-automation/which-task-to-automate-first.md) | [Read on botslave.com](https://botslave.com/blog/which-task-to-automate-first) |
 | [Business Automation at Peak Volume: Backlog, Priority and What It Drops First](playbooks/business-automation/business-automation-peak-volume-backlog-control.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-peak-volume-backlog-control) |
 | [Re-Running a Workflow After an Outage: Which Steps Are Safe to Replay](playbooks/business-automation/rerun-workflow-after-outage-safe-steps.md) | [Read on botslave.com](https://botslave.com/blog/rerun-workflow-after-outage-safe-steps) |
@@ -52,6 +54,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [JA4 TLS Fingerprinting in Web Scraping: Diagnosing ClientHello Mismatches, JA4 Signals, and Pre-HTTP WAF Blocks](playbooks/web-scraping/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics.md) | [Read on botslave.com](https://botslave.com/blog/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics) |
+| [Evaluating Ecommerce Price Scraper Services: Geo-Localized Pricing, Variant Offers, and Freshness Acceptance](playbooks/web-scraping/ecommerce-price-scraper-services-geo-variants-freshness.md) | [Read on botslave.com](https://botslave.com/blog/ecommerce-price-scraper-services-geo-variants-freshness) |
 | [Same URL, Different Price: What Your Catalog Crawl Must Prove](playbooks/web-scraping/catalog-crawl-price-consistency-test.md) | [Read on botslave.com](https://botslave.com/blog/catalog-crawl-price-consistency-test) |
 | [Shared Egress IPs: Why Your Crawler Gets 429s and How to Prove It](playbooks/web-scraping/shared-egress-ip-crawler-429-attribution.md) | [Read on botslave.com](https://botslave.com/blog/shared-egress-ip-crawler-429-attribution) |
 | [Daily Product Data Refresh: What the Request Budget Actually Covers](playbooks/web-scraping/daily-product-data-refresh-request-budget.md) | [Read on botslave.com](https://botslave.com/blog/daily-product-data-refresh-request-budget) |
