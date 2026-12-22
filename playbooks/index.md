@@ -22,6 +22,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [Automated CVE Remediation at Scale: The Context Pack for Batch Patching](ai-agents/cve-remediation-agent-context-pack.md) — [Source](https://botslave.com/blog/cve-remediation-agent-context-pack)
 - [CVE Remediation Agents: Prove the Patch Fixed the CVE Before You Merge](ai-agents/cve-remediation-agent-patch-verification.md) — [Source](https://botslave.com/blog/cve-remediation-agent-patch-verification)
 - [Git for AI Agent Teams: Branching, Review and Provenance When Most Commits Aren't Human](ai-agents/git-for-ai-agent-teams.md) — [Source](https://botslave.com/blog/git-for-ai-agent-teams)
+- [Your Browser History Is a Dataset: Build a Local, Private Bookmark Brain with a Local LLM](ai-agents/local-llm-browser-history-bookmark-system.md) — [Source](https://botslave.com/blog/local-llm-browser-history-bookmark-system)
 - [Rule, Parser or LLM: Choosing the Route for a Repeated Data Task](ai-agents/rule-parser-or-llm-data-task-route.md) — [Source](https://botslave.com/blog/rule-parser-or-llm-data-task-route)
 
 ## business-automation
@@ -30,6 +31,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [CVE Remediation Workflow Automation: From Scanner Output to Verified Closure](business-automation/cve-remediation-workflow-automation.md) — [Source](https://botslave.com/blog/cve-remediation-workflow-automation)
 - [Dark Software Factories: What Runs Lights-Out and What Breaks Without a Human in the Loop](business-automation/dark-software-factories-lights-out.md) — [Source](https://botslave.com/blog/dark-software-factories-lights-out)
 - [Package Remediation Workflow: Automate Safe Upgrades](business-automation/package-remediation-workflow-automation.md) — [Source](https://botslave.com/blog/package-remediation-workflow-automation)
+- [Process Drift After Go-Live: Which Steps Still Reach the Automation](business-automation/process-drift-step-coverage-register.md) — [Source](https://botslave.com/blog/process-drift-step-coverage-register)
 - [Re-Running a Workflow After an Outage: Which Steps Are Safe to Replay](business-automation/rerun-workflow-after-outage-safe-steps.md) — [Source](https://botslave.com/blog/rerun-workflow-after-outage-safe-steps)
 - [Supplier Price List Automation: Validate Before the Catalog Update](business-automation/supplier-price-list-automation-ingestion-controls.md) — [Source](https://botslave.com/blog/supplier-price-list-automation-ingestion-controls)
 - [Which Task to Automate First: An Intake Triage Scorecard](business-automation/which-task-to-automate-first.md) — [Source](https://botslave.com/blog/which-task-to-automate-first)
