@@ -57,4 +57,4 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [Product Data Extraction Accuracy: Field-Level Test Plan](web-scraping/product-data-extraction-accuracy-test.md) — [Source](https://botslave.com/blog/product-data-extraction-accuracy-test)
 - [Missing Product Variants: What Your Catalog Crawl Must Prove](web-scraping/product-variant-coverage-acceptance.md) — [Source](https://botslave.com/blog/product-variant-coverage-acceptance)
 - [Shared Egress IPs: Why Your Crawler Gets 429s and How to Prove It](web-scraping/shared-egress-ip-crawler-429-attribution.md) — [Source](https://botslave.com/blog/shared-egress-ip-crawler-429-attribution)
-- [waf-anti-bot-and-proxy-diagnostics](web-scraping/waf-anti-bot-and-proxy-diagnostics.md) — [Source](https://botslave.com/blog/waf-anti-bot-and-proxy-diagnostics)
+
