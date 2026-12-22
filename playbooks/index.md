@@ -1,0 +1,60 @@
+# Botslave Engineering Playbooks
+
+Production architecture playbooks, anti-bot checklists, AI agent guardrails, and data pipeline reliability notes published by [Botslave Engineering](https://botslave.com).
+
+- Main Website: [https://botslave.com](https://botslave.com)
+- Engineering Blog: [https://botslave.com/blog](https://botslave.com/blog)
+- Free Diagnostic Tools: [Tools Lab](https://botslave.com/tools) · [Target WAF Inspector](https://botslave.com/waf-check) · [Anti-Bot Fingerprint Tester](https://botslave.com/bot-test) · [IP Reputation Check](https://botslave.com/ip-check) · [cURL to Scraper](https://botslave.com/curl-to-scraper)
+- Target Blueprints: [All 24 WAF & Marketplace Blueprints](https://botslave.com/targets) · [Cloudflare](https://botslave.com/targets/cloudflare) · [DataDome](https://botslave.com/targets/datadome) · [Akamai](https://botslave.com/targets/akamai) · [Shopee](https://botslave.com/targets/shopee) · [Amazon](https://botslave.com/targets/amazon)
+- Services: [Web Scraping & Data Extraction](https://botslave.com/services/web-scraping) · [Custom APIs & Data Pipelines](https://botslave.com/services/data-pipelines)
+
+## ai-agents
+
+- [AI Agent Approval Capacity: Size the Human Gate Before You Sign](ai-agents/ai-agent-approval-capacity-reviewer-load.md) — [Source](https://botslave.com/blog/ai-agent-approval-capacity-reviewer-load)
+- [AI Agent Audit Trail: Prove What the Agent Did and Who Approved It](ai-agents/ai-agent-audit-trail.md) — [Source](https://botslave.com/blog/ai-agent-audit-trail)
+- [AI Agent Cost per Run: A Step Limit Is Not a Spend Limit](ai-agents/ai-agent-cost-per-run-step-limit.md) — [Source](https://botslave.com/blog/ai-agent-cost-per-run-step-limit)
+- [Removing a Human Gate: What Evidence an Agent Action Class Needs](ai-agents/ai-agent-human-gate-removal-evidence.md) — [Source](https://botslave.com/blog/ai-agent-human-gate-removal-evidence)
+- [AI Agent Least Privilege: Scoped Credentials for Portal Access](ai-agents/ai-agent-least-privilege-scoped-credentials.md) — [Source](https://botslave.com/blog/ai-agent-least-privilege-scoped-credentials)
+- [AI Agent Prompt Injection: Testing Untrusted Content Before Tool Access](ai-agents/ai-agent-prompt-injection-acceptance-test.md) — [Source](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test)
+- [Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract](ai-agents/ai-agent-tool-contract-change-reacceptance.md) — [Source](https://botslave.com/blog/ai-agent-tool-contract-change-reacceptance)
+- [Why Arc Browser Is Shutting Down (Deprecated): Sunset Dates & Migration Guide](ai-agents/arc-shutdown-browser-automation-lessons.md) — [Source](https://botslave.com/blog/arc-shutdown-browser-automation-lessons)
+- [Custom AI Agent Development Services: Cost and Process Guide](ai-agents/custom-ai-agent-development-services.md) — [Source](https://botslave.com/blog/custom-ai-agent-development-services)
+- [Automated CVE Remediation at Scale: The Context Pack for Batch Patching](ai-agents/cve-remediation-agent-context-pack.md) — [Source](https://botslave.com/blog/cve-remediation-agent-context-pack)
+- [CVE Remediation Agents: Prove the Patch Fixed the CVE Before You Merge](ai-agents/cve-remediation-agent-patch-verification.md) — [Source](https://botslave.com/blog/cve-remediation-agent-patch-verification)
+- [Git for AI Agent Teams: Branching, Review and Provenance When Most Commits Aren't Human](ai-agents/git-for-ai-agent-teams.md) — [Source](https://botslave.com/blog/git-for-ai-agent-teams)
+- [Rule, Parser or LLM: Choosing the Route for a Repeated Data Task](ai-agents/rule-parser-or-llm-data-task-route.md) — [Source](https://botslave.com/blog/rule-parser-or-llm-data-task-route)
+
+## business-automation
+
+- [Business Automation at Peak Volume: Backlog, Priority and What It Drops First](business-automation/business-automation-peak-volume-backlog-control.md) — [Source](https://botslave.com/blog/business-automation-peak-volume-backlog-control)
+- [CVE Remediation Workflow Automation: From Scanner Output to Verified Closure](business-automation/cve-remediation-workflow-automation.md) — [Source](https://botslave.com/blog/cve-remediation-workflow-automation)
+- [Dark Software Factories: What Runs Lights-Out and What Breaks Without a Human in the Loop](business-automation/dark-software-factories-lights-out.md) — [Source](https://botslave.com/blog/dark-software-factories-lights-out)
+- [Package Remediation Workflow: Automate Safe Upgrades](business-automation/package-remediation-workflow-automation.md) — [Source](https://botslave.com/blog/package-remediation-workflow-automation)
+- [Re-Running a Workflow After an Outage: Which Steps Are Safe to Replay](business-automation/rerun-workflow-after-outage-safe-steps.md) — [Source](https://botslave.com/blog/rerun-workflow-after-outage-safe-steps)
+- [Supplier Price List Automation: Validate Before the Catalog Update](business-automation/supplier-price-list-automation-ingestion-controls.md) — [Source](https://botslave.com/blog/supplier-price-list-automation-ingestion-controls)
+- [Which Task to Automate First: An Intake Triage Scorecard](business-automation/which-task-to-automate-first.md) — [Source](https://botslave.com/blog/which-task-to-automate-first)
+
+## data-pipelines
+
+- [CVE Remediation Data Pipeline: From Feeds to Asset-Matched Queue](data-pipelines/cve-remediation-data-pipeline-feed-asset-matching.md) — [Source](https://botslave.com/blog/cve-remediation-data-pipeline-feed-asset-matching)
+- [The Watermark Gap: Records That Fall Between Two Runs](data-pipelines/daily-sync-watermark-gap.md) — [Source](https://botslave.com/blog/daily-sync-watermark-gap)
+- [Data Pipeline Platforms: API Connectivity Decision Test](data-pipelines/data-pipeline-platforms-api-connectivity.md) — [Source](https://botslave.com/blog/data-pipeline-platforms-api-connectivity)
+- [Deleted Upstream, Still Live Downstream: Proving a Product Was Retired](data-pipelines/deleted-upstream-still-live-downstream.md) — [Source](https://botslave.com/blog/deleted-upstream-still-live-downstream)
+- [5 Event-Driven Data Pipeline Failure Modes (and How to Fix Them)](data-pipelines/event-driven-pipeline-failure-modes.md) — [Source](https://botslave.com/blog/event-driven-pipeline-failure-modes)
+- [Field-Level Freshness Contracts for Crawled Data](data-pipelines/field-level-freshness-contracts-crawled-data.md) — [Source](https://botslave.com/blog/field-level-freshness-contracts-crawled-data)
+- [Product Data Quality Monitoring: Detect Missing, Stale and Incorrect Records](data-pipelines/product-data-quality-monitoring.md) — [Source](https://botslave.com/blog/product-data-quality-monitoring)
+- [Webhook vs Polling: Prove a Feed Is Neither Lost nor Duplicated](data-pipelines/webhook-vs-polling-data-feed-acceptance.md) — [Source](https://botslave.com/blog/webhook-vs-polling-data-feed-acceptance)
+
+## web-scraping
+
+- [Same URL, Different Price: What Your Catalog Crawl Must Prove](web-scraping/catalog-crawl-price-consistency-test.md) — [Source](https://botslave.com/blog/catalog-crawl-price-consistency-test)
+- [Catalog Crawl Redirects: Identity, Coverage and Acceptance](web-scraping/catalog-crawl-redirects-identity-coverage.md) — [Source](https://botslave.com/blog/catalog-crawl-redirects-identity-coverage)
+- [Why Your Crawler Returns 200 and Still Loses Data: A Buyer's Acceptance Checklist](web-scraping/crawler-silent-data-loss-acceptance-checklist.md) — [Source](https://botslave.com/blog/crawler-silent-data-loss-acceptance-checklist)
+- [Daily Product Data Refresh: What the Request Budget Actually Covers](web-scraping/daily-product-data-refresh-request-budget.md) — [Source](https://botslave.com/blog/daily-product-data-refresh-request-budget)
+- [Incremental Product Data Collection: Detect Changes Without Losing Freshness](web-scraping/incremental-product-data-change-detection.md) — [Source](https://botslave.com/blog/incremental-product-data-change-detection)
+- [Pre-Pilot Crawl Audit: Policy Text vs Observed Enforcement](web-scraping/pre-pilot-crawl-permission-audit.md) — [Source](https://botslave.com/blog/pre-pilot-crawl-permission-audit)
+- [Product Data Cost per Usable Record: Build vs Buy Worksheet](web-scraping/product-data-cost-per-usable-record.md) — [Source](https://botslave.com/blog/product-data-cost-per-usable-record)
+- [Product Data Extraction Accuracy: Field-Level Test Plan](web-scraping/product-data-extraction-accuracy-test.md) — [Source](https://botslave.com/blog/product-data-extraction-accuracy-test)
+- [Missing Product Variants: What Your Catalog Crawl Must Prove](web-scraping/product-variant-coverage-acceptance.md) — [Source](https://botslave.com/blog/product-variant-coverage-acceptance)
+- [Shared Egress IPs: Why Your Crawler Gets 429s and How to Prove It](web-scraping/shared-egress-ip-crawler-429-attribution.md) — [Source](https://botslave.com/blog/shared-egress-ip-crawler-429-attribution)
+- [waf-anti-bot-and-proxy-diagnostics](web-scraping/waf-anti-bot-and-proxy-diagnostics.md) — [Source](https://botslave.com/blog/waf-anti-bot-and-proxy-diagnostics)
