@@ -21,7 +21,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 | [AI Agent Audit Trail: Prove What the Agent Did and Who Approved It](playbooks/ai-agents/ai-agent-audit-trail.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-audit-trail) |
 | [AI Agent Least Privilege: Scoped Credentials for Portal Access](playbooks/ai-agents/ai-agent-least-privilege-scoped-credentials.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-least-privilege-scoped-credentials) |
 | [CVE Remediation Agents: Prove the Patch Fixed the CVE Before You Merge](playbooks/ai-agents/cve-remediation-agent-patch-verification.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-agent-patch-verification) |
-| [AI Agent Prompt Injection: Testing Untrusted Content Before Tool Access](playbooks/ai-agents/ai-agent-prompt-injection-acceptance-test.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test) |
+| [How to Test AI Agents for Prompt Injection Before Tool Access](playbooks/ai-agents/ai-agent-prompt-injection-acceptance-test.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test) |
 | [Rule, Parser or LLM: Choosing the Route for a Repeated Data Task](playbooks/ai-agents/rule-parser-or-llm-data-task-route.md) | [Read on botslave.com](https://botslave.com/blog/rule-parser-or-llm-data-task-route) |
 | [Custom AI Agent Development Services: Cost and Process Guide](playbooks/ai-agents/custom-ai-agent-development-services.md) | [Read on botslave.com](https://botslave.com/blog/custom-ai-agent-development-services) |
 | [Git for AI Agent Teams: Branching, Review and Provenance When Most Commits Aren't Human](playbooks/ai-agents/git-for-ai-agent-teams.md) | [Read on botslave.com](https://botslave.com/blog/git-for-ai-agent-teams) |
@@ -31,6 +31,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [How to Validate Email Addresses Without Sending Mail: MX Records, Catch-Alls, SMTP Probing](playbooks/business-automation/email-validation-mx-catch-all-smtp-probing.md) | [Read on botslave.com](https://botslave.com/blog/email-validation-mx-catch-all-smtp-probing) |
 | [Process Drift After Go-Live: Which Steps Still Reach the Automation](playbooks/business-automation/process-drift-step-coverage-register.md) | [Read on botslave.com](https://botslave.com/blog/process-drift-step-coverage-register) |
 | [Which Task to Automate First: An Intake Triage Scorecard](playbooks/business-automation/which-task-to-automate-first.md) | [Read on botslave.com](https://botslave.com/blog/which-task-to-automate-first) |
 | [Business Automation at Peak Volume: Backlog, Priority and What It Drops First](playbooks/business-automation/business-automation-peak-volume-backlog-control.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-peak-volume-backlog-control) |
@@ -44,6 +45,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Two-Way Sync Conflicts: Decide Which System Owns Each Field](playbooks/data-pipelines/two-way-sync-field-authority-conflicts.md) | [Read on botslave.com](https://botslave.com/blog/two-way-sync-field-authority-conflicts) |
 | [Deleted Upstream, Still Live Downstream: Proving a Product Was Retired](playbooks/data-pipelines/deleted-upstream-still-live-downstream.md) | [Read on botslave.com](https://botslave.com/blog/deleted-upstream-still-live-downstream) |
 | [Data Pipeline Platforms: API Connectivity Decision Test](playbooks/data-pipelines/data-pipeline-platforms-api-connectivity.md) | [Read on botslave.com](https://botslave.com/blog/data-pipeline-platforms-api-connectivity) |
 | [Field-Level Freshness Contracts for Crawled Data](playbooks/data-pipelines/field-level-freshness-contracts-crawled-data.md) | [Read on botslave.com](https://botslave.com/blog/field-level-freshness-contracts-crawled-data) |
@@ -54,6 +56,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Authenticated Web Scraping: Session Boundaries, Token Lifecycle, and Safe Credential Handling](playbooks/web-scraping/authenticated-web-scraping-session-boundaries-token-lifecycle.md) | [Read on botslave.com](https://botslave.com/blog/authenticated-web-scraping-session-boundaries-token-lifecycle) |
+| [Web Scraping Services for Ecommerce: Costs and Providers](playbooks/web-scraping/web-scraping-services-for-ecommerce.md) | [Read on botslave.com](https://botslave.com/blog/web-scraping-services-for-ecommerce) |
 | [JA4 TLS Fingerprinting in Web Scraping: Diagnosing ClientHello Mismatches, JA4 Signals, and Pre-HTTP WAF Blocks](playbooks/web-scraping/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics.md) | [Read on botslave.com](https://botslave.com/blog/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics) |
 | [Evaluating Ecommerce Price Scraper Services: Geo-Localized Pricing, Variant Offers, and Freshness Acceptance](playbooks/web-scraping/ecommerce-price-scraper-services-geo-variants-freshness.md) | [Read on botslave.com](https://botslave.com/blog/ecommerce-price-scraper-services-geo-variants-freshness) |
 | [Same URL, Different Price: What Your Catalog Crawl Must Prove](playbooks/web-scraping/catalog-crawl-price-consistency-test.md) | [Read on botslave.com](https://botslave.com/blog/catalog-crawl-price-consistency-test) |
