@@ -17,6 +17,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [AI Agent Least Privilege: Scoped Credentials for Portal Access](ai-agents/ai-agent-least-privilege-scoped-credentials.md) — [Source](https://botslave.com/blog/ai-agent-least-privilege-scoped-credentials)
 - [How to Test AI Agents for Prompt Injection Before Tool Access](ai-agents/ai-agent-prompt-injection-acceptance-test.md) — [Source](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test)
 - [Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract](ai-agents/ai-agent-tool-contract-change-reacceptance.md) — [Source](https://botslave.com/blog/ai-agent-tool-contract-change-reacceptance)
+- [AI Document Extraction Accuracy: A Buyer's Acceptance Test](ai-agents/ai-document-extraction-accuracy-test.md) — [Source](https://botslave.com/blog/ai-document-extraction-accuracy-test)
 - [Why Arc Browser Is Shutting Down (Deprecated): Sunset Dates & Migration Guide](ai-agents/arc-shutdown-browser-automation-lessons.md) — [Source](https://botslave.com/blog/arc-shutdown-browser-automation-lessons)
 - [Custom AI Agent Development Services: Cost and Process Guide](ai-agents/custom-ai-agent-development-services.md) — [Source](https://botslave.com/blog/custom-ai-agent-development-services)
 - [Automated CVE Remediation at Scale: The Context Pack for Batch Patching](ai-agents/cve-remediation-agent-context-pack.md) — [Source](https://botslave.com/blog/cve-remediation-agent-context-pack)
