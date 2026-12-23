@@ -30,6 +30,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [Business Automation at Peak Volume: Backlog, Priority and What It Drops First](business-automation/business-automation-peak-volume-backlog-control.md) — [Source](https://botslave.com/blog/business-automation-peak-volume-backlog-control)
 - [CVE Remediation Workflow Automation: From Scanner Output to Verified Closure](business-automation/cve-remediation-workflow-automation.md) — [Source](https://botslave.com/blog/cve-remediation-workflow-automation)
 - [Dark Software Factories: What Runs Lights-Out and What Breaks Without a Human in the Loop](business-automation/dark-software-factories-lights-out.md) — [Source](https://botslave.com/blog/dark-software-factories-lights-out)
+- [How to Validate Email Addresses Without Sending Mail: MX Records, Catch-Alls, SMTP Probing](business-automation/email-validation-mx-catch-all-smtp-probing.md) — [Source](https://botslave.com/blog/email-validation-mx-catch-all-smtp-probing)
 - [Package Remediation Workflow: Automate Safe Upgrades](business-automation/package-remediation-workflow-automation.md) — [Source](https://botslave.com/blog/package-remediation-workflow-automation)
 - [Process Drift After Go-Live: Which Steps Still Reach the Automation](business-automation/process-drift-step-coverage-register.md) — [Source](https://botslave.com/blog/process-drift-step-coverage-register)
 - [Re-Running a Workflow After an Outage: Which Steps Are Safe to Replay](business-automation/rerun-workflow-after-outage-safe-steps.md) — [Source](https://botslave.com/blog/rerun-workflow-after-outage-safe-steps)
@@ -45,6 +46,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [5 Event-Driven Data Pipeline Failure Modes (and How to Fix Them)](data-pipelines/event-driven-pipeline-failure-modes.md) — [Source](https://botslave.com/blog/event-driven-pipeline-failure-modes)
 - [Field-Level Freshness Contracts for Crawled Data](data-pipelines/field-level-freshness-contracts-crawled-data.md) — [Source](https://botslave.com/blog/field-level-freshness-contracts-crawled-data)
 - [Product Data Quality Monitoring: Detect Missing, Stale and Incorrect Records](data-pipelines/product-data-quality-monitoring.md) — [Source](https://botslave.com/blog/product-data-quality-monitoring)
+- [Two-Way Sync Conflicts: Decide Which System Owns Each Field](data-pipelines/two-way-sync-field-authority-conflicts.md) — [Source](https://botslave.com/blog/two-way-sync-field-authority-conflicts)
 - [Webhook vs Polling: Prove a Feed Is Neither Lost nor Duplicated](data-pipelines/webhook-vs-polling-data-feed-acceptance.md) — [Source](https://botslave.com/blog/webhook-vs-polling-data-feed-acceptance)
 
 ## web-scraping
