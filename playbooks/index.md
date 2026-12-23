@@ -15,7 +15,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [AI Agent Cost per Run: A Step Limit Is Not a Spend Limit](ai-agents/ai-agent-cost-per-run-step-limit.md) — [Source](https://botslave.com/blog/ai-agent-cost-per-run-step-limit)
 - [Removing a Human Gate: What Evidence an Agent Action Class Needs](ai-agents/ai-agent-human-gate-removal-evidence.md) — [Source](https://botslave.com/blog/ai-agent-human-gate-removal-evidence)
 - [AI Agent Least Privilege: Scoped Credentials for Portal Access](ai-agents/ai-agent-least-privilege-scoped-credentials.md) — [Source](https://botslave.com/blog/ai-agent-least-privilege-scoped-credentials)
-- [AI Agent Prompt Injection: Testing Untrusted Content Before Tool Access](ai-agents/ai-agent-prompt-injection-acceptance-test.md) — [Source](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test)
+- [How to Test AI Agents for Prompt Injection Before Tool Access](ai-agents/ai-agent-prompt-injection-acceptance-test.md) — [Source](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test)
 - [Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract](ai-agents/ai-agent-tool-contract-change-reacceptance.md) — [Source](https://botslave.com/blog/ai-agent-tool-contract-change-reacceptance)
 - [Why Arc Browser Is Shutting Down (Deprecated): Sunset Dates & Migration Guide](ai-agents/arc-shutdown-browser-automation-lessons.md) — [Source](https://botslave.com/blog/arc-shutdown-browser-automation-lessons)
 - [Custom AI Agent Development Services: Cost and Process Guide](ai-agents/custom-ai-agent-development-services.md) — [Source](https://botslave.com/blog/custom-ai-agent-development-services)
@@ -61,4 +61,5 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [Product Data Extraction Accuracy: Field-Level Test Plan](web-scraping/product-data-extraction-accuracy-test.md) — [Source](https://botslave.com/blog/product-data-extraction-accuracy-test)
 - [Missing Product Variants: What Your Catalog Crawl Must Prove](web-scraping/product-variant-coverage-acceptance.md) — [Source](https://botslave.com/blog/product-variant-coverage-acceptance)
 - [Shared Egress IPs: Why Your Crawler Gets 429s and How to Prove It](web-scraping/shared-egress-ip-crawler-429-attribution.md) — [Source](https://botslave.com/blog/shared-egress-ip-crawler-429-attribution)
+- [Web Scraping Services for Ecommerce: Costs and Providers](web-scraping/web-scraping-services-for-ecommerce.md) — [Source](https://botslave.com/blog/web-scraping-services-for-ecommerce)
 
