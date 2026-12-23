@@ -49,6 +49,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 
 ## web-scraping
 
+- [Authenticated Web Scraping: Session Boundaries, Token Lifecycle, and Safe Credential Handling](web-scraping/authenticated-web-scraping-session-boundaries-token-lifecycle.md) — [Source](https://botslave.com/blog/authenticated-web-scraping-session-boundaries-token-lifecycle)
 - [Same URL, Different Price: What Your Catalog Crawl Must Prove](web-scraping/catalog-crawl-price-consistency-test.md) — [Source](https://botslave.com/blog/catalog-crawl-price-consistency-test)
 - [Catalog Crawl Redirects: Identity, Coverage and Acceptance](web-scraping/catalog-crawl-redirects-identity-coverage.md) — [Source](https://botslave.com/blog/catalog-crawl-redirects-identity-coverage)
 - [Why Your Crawler Returns 200 and Still Loses Data: A Buyer's Acceptance Checklist](web-scraping/crawler-silent-data-loss-acceptance-checklist.md) — [Source](https://botslave.com/blog/crawler-silent-data-loss-acceptance-checklist)
