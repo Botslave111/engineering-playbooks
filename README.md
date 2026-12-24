@@ -14,6 +14,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [AI Document Extraction Accuracy: A Buyer's Acceptance Test](playbooks/ai-agents/ai-document-extraction-accuracy-test.md) | [Read on botslave.com](https://botslave.com/blog/ai-document-extraction-accuracy-test) |
+| [AI Workflow Prototype to Production: Designing the Data-to-UI Handoff for B2B Apps](playbooks/ai-agents/ai-workflow-prototype-to-production-ui-data-handoff.md) | [Read on botslave.com](https://botslave.com/blog/ai-workflow-prototype-to-production-ui-data-handoff) |
 | [Your Browser History Is a Dataset: Build a Local, Private Bookmark Brain with a Local LLM](playbooks/ai-agents/local-llm-browser-history-bookmark-system.md) | [Read on botslave.com](https://botslave.com/blog/local-llm-browser-history-bookmark-system) |
 | [Removing a Human Gate: What Evidence an Agent Action Class Needs](playbooks/ai-agents/ai-agent-human-gate-removal-evidence.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-human-gate-removal-evidence) |
 | [Automated CVE Remediation at Scale: The Context Pack for Batch Patching](playbooks/ai-agents/cve-remediation-agent-context-pack.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-agent-context-pack) |
@@ -31,6 +33,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Approval Routing: Who May Approve, and What to Do When Nobody Can](playbooks/business-automation/approval-routing-eligibility-delegation.md) | [Read on botslave.com](https://botslave.com/blog/approval-routing-eligibility-delegation) |
 | [How to Validate Email Addresses Without Sending Mail: MX Records, Catch-Alls, SMTP Probing](playbooks/business-automation/email-validation-mx-catch-all-smtp-probing.md) | [Read on botslave.com](https://botslave.com/blog/email-validation-mx-catch-all-smtp-probing) |
 | [Process Drift After Go-Live: Which Steps Still Reach the Automation](playbooks/business-automation/process-drift-step-coverage-register.md) | [Read on botslave.com](https://botslave.com/blog/process-drift-step-coverage-register) |
 | [Which Task to Automate First: An Intake Triage Scorecard](playbooks/business-automation/which-task-to-automate-first.md) | [Read on botslave.com](https://botslave.com/blog/which-task-to-automate-first) |
@@ -45,6 +48,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Data Quality Assessment: Null Values Detection Methods in Production Data Pipelines](playbooks/data-pipelines/data-quality-assessment-null-values-detection-methods.md) | [Read on botslave.com](https://botslave.com/blog/data-quality-assessment-null-values-detection-methods) |
 | [Two-Way Sync Conflicts: Decide Which System Owns Each Field](playbooks/data-pipelines/two-way-sync-field-authority-conflicts.md) | [Read on botslave.com](https://botslave.com/blog/two-way-sync-field-authority-conflicts) |
 | [Deleted Upstream, Still Live Downstream: Proving a Product Was Retired](playbooks/data-pipelines/deleted-upstream-still-live-downstream.md) | [Read on botslave.com](https://botslave.com/blog/deleted-upstream-still-live-downstream) |
 | [Data Pipeline Platforms: API Connectivity Decision Test](playbooks/data-pipelines/data-pipeline-platforms-api-connectivity.md) | [Read on botslave.com](https://botslave.com/blog/data-pipeline-platforms-api-connectivity) |
@@ -56,7 +60,6 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
-| [Authenticated Web Scraping: Session Boundaries, Token Lifecycle, and Safe Credential Handling](playbooks/web-scraping/authenticated-web-scraping-session-boundaries-token-lifecycle.md) | [Read on botslave.com](https://botslave.com/blog/authenticated-web-scraping-session-boundaries-token-lifecycle) |
 | [Web Scraping Services for Ecommerce: Costs and Providers](playbooks/web-scraping/web-scraping-services-for-ecommerce.md) | [Read on botslave.com](https://botslave.com/blog/web-scraping-services-for-ecommerce) |
 | [JA4 TLS Fingerprinting in Web Scraping: Diagnosing ClientHello Mismatches, JA4 Signals, and Pre-HTTP WAF Blocks](playbooks/web-scraping/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics.md) | [Read on botslave.com](https://botslave.com/blog/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics) |
 | [Evaluating Ecommerce Price Scraper Services: Geo-Localized Pricing, Variant Offers, and Freshness Acceptance](playbooks/web-scraping/ecommerce-price-scraper-services-geo-variants-freshness.md) | [Read on botslave.com](https://botslave.com/blog/ecommerce-price-scraper-services-geo-variants-freshness) |
