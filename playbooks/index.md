@@ -18,6 +18,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [How to Test AI Agents for Prompt Injection Before Tool Access](ai-agents/ai-agent-prompt-injection-acceptance-test.md) — [Source](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test)
 - [Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract](ai-agents/ai-agent-tool-contract-change-reacceptance.md) — [Source](https://botslave.com/blog/ai-agent-tool-contract-change-reacceptance)
 - [AI Document Extraction Accuracy: A Buyer's Acceptance Test](ai-agents/ai-document-extraction-accuracy-test.md) — [Source](https://botslave.com/blog/ai-document-extraction-accuracy-test)
+- [AI Workflow Prototype to Production: Designing the Data-to-UI Handoff for B2B Apps](ai-agents/ai-workflow-prototype-to-production-ui-data-handoff.md) — [Source](https://botslave.com/blog/ai-workflow-prototype-to-production-ui-data-handoff)
 - [Why Arc Browser Is Shutting Down (Deprecated): Sunset Dates & Migration Guide](ai-agents/arc-shutdown-browser-automation-lessons.md) — [Source](https://botslave.com/blog/arc-shutdown-browser-automation-lessons)
 - [Custom AI Agent Development Services: Cost and Process Guide](ai-agents/custom-ai-agent-development-services.md) — [Source](https://botslave.com/blog/custom-ai-agent-development-services)
 - [Automated CVE Remediation at Scale: The Context Pack for Batch Patching](ai-agents/cve-remediation-agent-context-pack.md) — [Source](https://botslave.com/blog/cve-remediation-agent-context-pack)
@@ -52,7 +53,6 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 
 ## web-scraping
 
-- [Authenticated Web Scraping: Session Boundaries, Token Lifecycle, and Safe Credential Handling](web-scraping/authenticated-web-scraping-session-boundaries-token-lifecycle.md) — [Source](https://botslave.com/blog/authenticated-web-scraping-session-boundaries-token-lifecycle)
 - [Same URL, Different Price: What Your Catalog Crawl Must Prove](web-scraping/catalog-crawl-price-consistency-test.md) — [Source](https://botslave.com/blog/catalog-crawl-price-consistency-test)
 - [Catalog Crawl Redirects: Identity, Coverage and Acceptance](web-scraping/catalog-crawl-redirects-identity-coverage.md) — [Source](https://botslave.com/blog/catalog-crawl-redirects-identity-coverage)
 - [Why Your Crawler Returns 200 and Still Loses Data: A Buyer's Acceptance Checklist](web-scraping/crawler-silent-data-loss-acceptance-checklist.md) — [Source](https://botslave.com/blog/crawler-silent-data-loss-acceptance-checklist)
