@@ -44,6 +44,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [CVE Remediation Data Pipeline: From Feeds to Asset-Matched Queue](data-pipelines/cve-remediation-data-pipeline-feed-asset-matching.md) — [Source](https://botslave.com/blog/cve-remediation-data-pipeline-feed-asset-matching)
 - [The Watermark Gap: Records That Fall Between Two Runs](data-pipelines/daily-sync-watermark-gap.md) — [Source](https://botslave.com/blog/daily-sync-watermark-gap)
 - [Data Pipeline Platforms: API Connectivity Decision Test](data-pipelines/data-pipeline-platforms-api-connectivity.md) — [Source](https://botslave.com/blog/data-pipeline-platforms-api-connectivity)
+- [Data Quality Assessment: Null Values Detection Methods in Production Data Pipelines](data-pipelines/data-quality-assessment-null-values-detection-methods.md) — [Source](https://botslave.com/blog/data-quality-assessment-null-values-detection-methods)
 - [Deleted Upstream, Still Live Downstream: Proving a Product Was Retired](data-pipelines/deleted-upstream-still-live-downstream.md) — [Source](https://botslave.com/blog/deleted-upstream-still-live-downstream)
 - [5 Event-Driven Data Pipeline Failure Modes (and How to Fix Them)](data-pipelines/event-driven-pipeline-failure-modes.md) — [Source](https://botslave.com/blog/event-driven-pipeline-failure-modes)
 - [Field-Level Freshness Contracts for Crawled Data](data-pipelines/field-level-freshness-contracts-crawled-data.md) — [Source](https://botslave.com/blog/field-level-freshness-contracts-crawled-data)
