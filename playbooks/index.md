@@ -67,5 +67,6 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [Product Data Extraction Accuracy: Field-Level Test Plan](web-scraping/product-data-extraction-accuracy-test.md) — [Source](https://botslave.com/blog/product-data-extraction-accuracy-test)
 - [Missing Product Variants: What Your Catalog Crawl Must Prove](web-scraping/product-variant-coverage-acceptance.md) — [Source](https://botslave.com/blog/product-variant-coverage-acceptance)
 - [Shared Egress IPs: Why Your Crawler Gets 429s and How to Prove It](web-scraping/shared-egress-ip-crawler-429-attribution.md) — [Source](https://botslave.com/blog/shared-egress-ip-crawler-429-attribution)
+- [Shopee Security Headers: TLS, Tokens & Bot Detection](web-scraping/shopee-security-headers-tls-tokens-bot-detection.md) — [Source](https://botslave.com/blog/shopee-security-headers-tls-tokens-bot-detection)
 - [Web Scraping Services for Ecommerce: Costs and Providers](web-scraping/web-scraping-services-for-ecommerce.md) — [Source](https://botslave.com/blog/web-scraping-services-for-ecommerce)
 
