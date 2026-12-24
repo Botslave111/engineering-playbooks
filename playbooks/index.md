@@ -29,6 +29,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 
 ## business-automation
 
+- [Approval Routing: Who May Approve, and What to Do When Nobody Can](business-automation/approval-routing-eligibility-delegation.md) — [Source](https://botslave.com/blog/approval-routing-eligibility-delegation)
 - [Business Automation at Peak Volume: Backlog, Priority and What It Drops First](business-automation/business-automation-peak-volume-backlog-control.md) — [Source](https://botslave.com/blog/business-automation-peak-volume-backlog-control)
 - [CVE Remediation Workflow Automation: From Scanner Output to Verified Closure](business-automation/cve-remediation-workflow-automation.md) — [Source](https://botslave.com/blog/cve-remediation-workflow-automation)
 - [Dark Software Factories: What Runs Lights-Out and What Breaks Without a Human in the Loop](business-automation/dark-software-factories-lights-out.md) — [Source](https://botslave.com/blog/dark-software-factories-lights-out)
