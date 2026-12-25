@@ -51,6 +51,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [5 Event-Driven Data Pipeline Failure Modes (and How to Fix Them)](data-pipelines/event-driven-pipeline-failure-modes.md) — [Source](https://botslave.com/blog/event-driven-pipeline-failure-modes)
 - [Field-Level Freshness Contracts for Crawled Data](data-pipelines/field-level-freshness-contracts-crawled-data.md) — [Source](https://botslave.com/blog/field-level-freshness-contracts-crawled-data)
 - [Product Data Quality Monitoring: Detect Missing, Stale and Incorrect Records](data-pipelines/product-data-quality-monitoring.md) — [Source](https://botslave.com/blog/product-data-quality-monitoring)
+- [Which Store Data Is Worth Piping Into Your Email Platform, and What to Do With It Once It's There](data-pipelines/store-data-email-platform.md) — [Source](https://botslave.com/blog/store-data-email-platform)
 - [Two-Way Sync Conflicts: Decide Which System Owns Each Field](data-pipelines/two-way-sync-field-authority-conflicts.md) — [Source](https://botslave.com/blog/two-way-sync-field-authority-conflicts)
 - [Webhook vs Polling: Prove a Feed Is Neither Lost nor Duplicated](data-pipelines/webhook-vs-polling-data-feed-acceptance.md) — [Source](https://botslave.com/blog/webhook-vs-polling-data-feed-acceptance)
 
