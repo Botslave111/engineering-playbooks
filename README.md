@@ -33,6 +33,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Business Automation Go-Live: Shadow Run, Failure Drills, First-Batch Reconciliation](playbooks/business-automation/business-automation-go-live-shadow-run.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-go-live-shadow-run) |
 | [Approval Routing: Who May Approve, and What to Do When Nobody Can](playbooks/business-automation/approval-routing-eligibility-delegation.md) | [Read on botslave.com](https://botslave.com/blog/approval-routing-eligibility-delegation) |
 | [How to Validate Email Addresses Without Sending Mail: MX Records, Catch-Alls, SMTP Probing](playbooks/business-automation/email-validation-mx-catch-all-smtp-probing.md) | [Read on botslave.com](https://botslave.com/blog/email-validation-mx-catch-all-smtp-probing) |
 | [Process Drift After Go-Live: Which Steps Still Reach the Automation](playbooks/business-automation/process-drift-step-coverage-register.md) | [Read on botslave.com](https://botslave.com/blog/process-drift-step-coverage-register) |
@@ -48,6 +49,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [The Watermark Gap: Records That Fall Between Two Runs](playbooks/data-pipelines/daily-sync-watermark-gap.md) | [Read on botslave.com](https://botslave.com/blog/daily-sync-watermark-gap) |
+| [Which Store Data Is Worth Piping Into Your Email Platform, and What to Do With It Once It's There](playbooks/data-pipelines/store-data-email-platform.md) | [Read on botslave.com](https://botslave.com/blog/store-data-email-platform) |
 | [Data Quality Assessment: Null Values Detection Methods in Production Data Pipelines](playbooks/data-pipelines/data-quality-assessment-null-values-detection-methods.md) | [Read on botslave.com](https://botslave.com/blog/data-quality-assessment-null-values-detection-methods) |
 | [Two-Way Sync Conflicts: Decide Which System Owns Each Field](playbooks/data-pipelines/two-way-sync-field-authority-conflicts.md) | [Read on botslave.com](https://botslave.com/blog/two-way-sync-field-authority-conflicts) |
 | [Deleted Upstream, Still Live Downstream: Proving a Product Was Retired](playbooks/data-pipelines/deleted-upstream-still-live-downstream.md) | [Read on botslave.com](https://botslave.com/blog/deleted-upstream-still-live-downstream) |
@@ -60,6 +63,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Shopee Security Headers: TLS, Tokens & Bot Detection](playbooks/web-scraping/shopee-security-headers-tls-tokens-bot-detection.md) | [Read on botslave.com](https://botslave.com/blog/shopee-security-headers-tls-tokens-bot-detection) |
 | [Web Scraping Services for Ecommerce: Costs and Providers](playbooks/web-scraping/web-scraping-services-for-ecommerce.md) | [Read on botslave.com](https://botslave.com/blog/web-scraping-services-for-ecommerce) |
 | [JA4 TLS Fingerprinting in Web Scraping: Diagnosing ClientHello Mismatches, JA4 Signals, and Pre-HTTP WAF Blocks](playbooks/web-scraping/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics.md) | [Read on botslave.com](https://botslave.com/blog/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics) |
 | [Evaluating Ecommerce Price Scraper Services: Geo-Localized Pricing, Variant Offers, and Freshness Acceptance](playbooks/web-scraping/ecommerce-price-scraper-services-geo-variants-freshness.md) | [Read on botslave.com](https://botslave.com/blog/ecommerce-price-scraper-services-geo-variants-freshness) |
