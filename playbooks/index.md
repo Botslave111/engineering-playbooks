@@ -30,6 +30,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 ## business-automation
 
 - [Approval Routing: Who May Approve, and What to Do When Nobody Can](business-automation/approval-routing-eligibility-delegation.md) — [Source](https://botslave.com/blog/approval-routing-eligibility-delegation)
+- [Business Automation Go-Live: Shadow Run, Failure Drills, First-Batch Reconciliation](business-automation/business-automation-go-live-shadow-run.md) — [Source](https://botslave.com/blog/business-automation-go-live-shadow-run)
 - [Business Automation at Peak Volume: Backlog, Priority and What It Drops First](business-automation/business-automation-peak-volume-backlog-control.md) — [Source](https://botslave.com/blog/business-automation-peak-volume-backlog-control)
 - [CVE Remediation Workflow Automation: From Scanner Output to Verified Closure](business-automation/cve-remediation-workflow-automation.md) — [Source](https://botslave.com/blog/cve-remediation-workflow-automation)
 - [Dark Software Factories: What Runs Lights-Out and What Breaks Without a Human in the Loop](business-automation/dark-software-factories-lights-out.md) — [Source](https://botslave.com/blog/dark-software-factories-lights-out)
@@ -65,7 +66,6 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [Pre-Pilot Crawl Audit: Policy Text vs Observed Enforcement](web-scraping/pre-pilot-crawl-permission-audit.md) — [Source](https://botslave.com/blog/pre-pilot-crawl-permission-audit)
 - [Product Data Cost per Usable Record: Build vs Buy Worksheet](web-scraping/product-data-cost-per-usable-record.md) — [Source](https://botslave.com/blog/product-data-cost-per-usable-record)
 - [Product Data Extraction Accuracy: Field-Level Test Plan](web-scraping/product-data-extraction-accuracy-test.md) — [Source](https://botslave.com/blog/product-data-extraction-accuracy-test)
-- [Missing Product Variants: What Your Catalog Crawl Must Prove](web-scraping/product-variant-coverage-acceptance.md) — [Source](https://botslave.com/blog/product-variant-coverage-acceptance)
 - [Shared Egress IPs: Why Your Crawler Gets 429s and How to Prove It](web-scraping/shared-egress-ip-crawler-429-attribution.md) — [Source](https://botslave.com/blog/shared-egress-ip-crawler-429-attribution)
 - [Shopee Security Headers: TLS, Tokens & Bot Detection](web-scraping/shopee-security-headers-tls-tokens-bot-detection.md) — [Source](https://botslave.com/blog/shopee-security-headers-tls-tokens-bot-detection)
 - [Web Scraping Services for Ecommerce: Costs and Providers](web-scraping/web-scraping-services-for-ecommerce.md) — [Source](https://botslave.com/blog/web-scraping-services-for-ecommerce)
