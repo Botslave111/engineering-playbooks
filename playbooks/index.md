@@ -38,6 +38,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [Package Remediation Workflow: Automate Safe Upgrades](business-automation/package-remediation-workflow-automation.md) — [Source](https://botslave.com/blog/package-remediation-workflow-automation)
 - [Process Drift After Go-Live: Which Steps Still Reach the Automation](business-automation/process-drift-step-coverage-register.md) — [Source](https://botslave.com/blog/process-drift-step-coverage-register)
 - [Re-Running a Workflow After an Outage: Which Steps Are Safe to Replay](business-automation/rerun-workflow-after-outage-safe-steps.md) — [Source](https://botslave.com/blog/rerun-workflow-after-outage-safe-steps)
+- [Supplier Bank-Detail Change Automation: Verify Before the Vendor Master Changes](business-automation/supplier-bank-detail-change-verification-automation.md) — [Source](https://botslave.com/blog/supplier-bank-detail-change-verification-automation)
 - [Supplier Price List Automation: Validate Before the Catalog Update](business-automation/supplier-price-list-automation-ingestion-controls.md) — [Source](https://botslave.com/blog/supplier-price-list-automation-ingestion-controls)
 - [Which Task to Automate First: An Intake Triage Scorecard](business-automation/which-task-to-automate-first.md) — [Source](https://botslave.com/blog/which-task-to-automate-first)
 
