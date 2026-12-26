@@ -14,6 +14,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract](playbooks/ai-agents/ai-agent-tool-contract-change-reacceptance.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-tool-contract-change-reacceptance) |
 | [AI Document Extraction Accuracy: A Buyer's Acceptance Test](playbooks/ai-agents/ai-document-extraction-accuracy-test.md) | [Read on botslave.com](https://botslave.com/blog/ai-document-extraction-accuracy-test) |
 | [AI Workflow Prototype to Production: Designing the Data-to-UI Handoff for B2B Apps](playbooks/ai-agents/ai-workflow-prototype-to-production-ui-data-handoff.md) | [Read on botslave.com](https://botslave.com/blog/ai-workflow-prototype-to-production-ui-data-handoff) |
 | [Your Browser History Is a Dataset: Build a Local, Private Bookmark Brain with a Local LLM](playbooks/ai-agents/local-llm-browser-history-bookmark-system.md) | [Read on botslave.com](https://botslave.com/blog/local-llm-browser-history-bookmark-system) |
@@ -33,6 +34,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Botslave LeadOps: Scoring US Clinic Leads from Public Data](playbooks/business-automation/leadops-autopilot-clinic-lead-scoring.md) | [Read on botslave.com](https://botslave.com/blog/leadops-autopilot-clinic-lead-scoring) |
+| [Supplier Bank-Detail Change Automation: Verify Before the Vendor Master Changes](playbooks/business-automation/supplier-bank-detail-change-verification-automation.md) | [Read on botslave.com](https://botslave.com/blog/supplier-bank-detail-change-verification-automation) |
 | [Business Automation Go-Live: Shadow Run, Failure Drills, First-Batch Reconciliation](playbooks/business-automation/business-automation-go-live-shadow-run.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-go-live-shadow-run) |
 | [Approval Routing: Who May Approve, and What to Do When Nobody Can](playbooks/business-automation/approval-routing-eligibility-delegation.md) | [Read on botslave.com](https://botslave.com/blog/approval-routing-eligibility-delegation) |
 | [How to Validate Email Addresses Without Sending Mail: MX Records, Catch-Alls, SMTP Probing](playbooks/business-automation/email-validation-mx-catch-all-smtp-probing.md) | [Read on botslave.com](https://botslave.com/blog/email-validation-mx-catch-all-smtp-probing) |
@@ -63,6 +66,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Marketplace Product Data APIs: Auth Gates vs. Catalog Feeds](playbooks/web-scraping/marketplace-product-data-apis-authorization-scoped.md) | [Read on botslave.com](https://botslave.com/blog/marketplace-product-data-apis-authorization-scoped) |
 | [Shopee Security Headers: TLS, Tokens & Bot Detection](playbooks/web-scraping/shopee-security-headers-tls-tokens-bot-detection.md) | [Read on botslave.com](https://botslave.com/blog/shopee-security-headers-tls-tokens-bot-detection) |
 | [Web Scraping Services for Ecommerce: Costs and Providers](playbooks/web-scraping/web-scraping-services-for-ecommerce.md) | [Read on botslave.com](https://botslave.com/blog/web-scraping-services-for-ecommerce) |
 | [JA4 TLS Fingerprinting in Web Scraping: Diagnosing ClientHello Mismatches, JA4 Signals, and Pre-HTTP WAF Blocks](playbooks/web-scraping/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics.md) | [Read on botslave.com](https://botslave.com/blog/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics) |
