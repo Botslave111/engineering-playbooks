@@ -47,6 +47,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 
 ## data-pipelines
 
+- [Crawl Job Overlap: Concurrency Control and Idempotent Writes](data-pipelines/crawl-job-overlap-concurrency-idempotent-writes.md) — [Source](https://botslave.com/blog/crawl-job-overlap-concurrency-idempotent-writes)
 - [CVE Remediation Data Pipeline: From Feeds to Asset-Matched Queue](data-pipelines/cve-remediation-data-pipeline-feed-asset-matching.md) — [Source](https://botslave.com/blog/cve-remediation-data-pipeline-feed-asset-matching)
 - [The Watermark Gap: Records That Fall Between Two Runs](data-pipelines/daily-sync-watermark-gap.md) — [Source](https://botslave.com/blog/daily-sync-watermark-gap)
 - [Data Pipeline Platforms: API Connectivity Decision Test](data-pipelines/data-pipeline-platforms-api-connectivity.md) — [Source](https://botslave.com/blog/data-pipeline-platforms-api-connectivity)
