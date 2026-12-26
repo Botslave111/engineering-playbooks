@@ -10,6 +10,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 
 ## ai-agents
 
+- [When Agents Outgrow Git: What Anthropic's Scion Migration Teaches Small Automation Teams](ai-agents/agents-outgrow-git-anthropic-scion-lessons.md) — [Source](https://botslave.com/blog/agents-outgrow-git-anthropic-scion-lessons)
 - [AI Agent Approval Capacity: Size the Human Gate Before You Sign](ai-agents/ai-agent-approval-capacity-reviewer-load.md) — [Source](https://botslave.com/blog/ai-agent-approval-capacity-reviewer-load)
 - [AI Agent Audit Trail: Prove What the Agent Did and Who Approved It](ai-agents/ai-agent-audit-trail.md) — [Source](https://botslave.com/blog/ai-agent-audit-trail)
 - [AI Agent Cost per Run: A Step Limit Is Not a Spend Limit](ai-agents/ai-agent-cost-per-run-step-limit.md) — [Source](https://botslave.com/blog/ai-agent-cost-per-run-step-limit)
