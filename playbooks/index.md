@@ -16,6 +16,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [AI Agent Cost per Run: A Step Limit Is Not a Spend Limit](ai-agents/ai-agent-cost-per-run-step-limit.md) — [Source](https://botslave.com/blog/ai-agent-cost-per-run-step-limit)
 - [Removing a Human Gate: What Evidence an Agent Action Class Needs](ai-agents/ai-agent-human-gate-removal-evidence.md) — [Source](https://botslave.com/blog/ai-agent-human-gate-removal-evidence)
 - [AI Agent Least Privilege: Scoped Credentials for Portal Access](ai-agents/ai-agent-least-privilege-scoped-credentials.md) — [Source](https://botslave.com/blog/ai-agent-least-privilege-scoped-credentials)
+- [AI Agent Model Deprecation: Regression-Test Data Extraction](ai-agents/ai-agent-model-deprecation-regression-pack.md) — [Source](https://botslave.com/blog/ai-agent-model-deprecation-regression-pack)
 - [How to Test AI Agents for Prompt Injection Before Tool Access](ai-agents/ai-agent-prompt-injection-acceptance-test.md) — [Source](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test)
 - [Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract](ai-agents/ai-agent-tool-contract-change-reacceptance.md) — [Source](https://botslave.com/blog/ai-agent-tool-contract-change-reacceptance)
 - [AI Document Extraction Accuracy: A Buyer's Acceptance Test](ai-agents/ai-document-extraction-accuracy-test.md) — [Source](https://botslave.com/blog/ai-document-extraction-accuracy-test)
