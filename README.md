@@ -14,6 +14,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [When Agents Outgrow Git: What Anthropic's Scion Migration Teaches Small Automation Teams](playbooks/ai-agents/agents-outgrow-git-anthropic-scion-lessons.md) | [Read on botslave.com](https://botslave.com/blog/agents-outgrow-git-anthropic-scion-lessons) |
 | [Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract](playbooks/ai-agents/ai-agent-tool-contract-change-reacceptance.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-tool-contract-change-reacceptance) |
 | [AI Document Extraction Accuracy: A Buyer's Acceptance Test](playbooks/ai-agents/ai-document-extraction-accuracy-test.md) | [Read on botslave.com](https://botslave.com/blog/ai-document-extraction-accuracy-test) |
 | [AI Workflow Prototype to Production: Designing the Data-to-UI Handoff for B2B Apps](playbooks/ai-agents/ai-workflow-prototype-to-production-ui-data-handoff.md) | [Read on botslave.com](https://botslave.com/blog/ai-workflow-prototype-to-production-ui-data-handoff) |
@@ -34,6 +35,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [When the System Has No API: Integration, File Exchange or UI Automation](playbooks/business-automation/automating-system-with-no-api.md) | [Read on botslave.com](https://botslave.com/blog/automating-system-with-no-api) |
+| [Business Automation Rollback Plan: Change Control First](playbooks/business-automation/business-automation-rollback-change-control.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-rollback-change-control) |
 | [Botslave LeadOps: Scoring US Clinic Leads from Public Data](playbooks/business-automation/leadops-autopilot-clinic-lead-scoring.md) | [Read on botslave.com](https://botslave.com/blog/leadops-autopilot-clinic-lead-scoring) |
 | [Supplier Bank-Detail Change Automation: Verify Before the Vendor Master Changes](playbooks/business-automation/supplier-bank-detail-change-verification-automation.md) | [Read on botslave.com](https://botslave.com/blog/supplier-bank-detail-change-verification-automation) |
 | [Business Automation Go-Live: Shadow Run, Failure Drills, First-Batch Reconciliation](playbooks/business-automation/business-automation-go-live-shadow-run.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-go-live-shadow-run) |
@@ -66,6 +69,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Product JSON-LD: Audit the Offer Before You Trust It](playbooks/web-scraping/product-json-ld-offer-audit.md) | [Read on botslave.com](https://botslave.com/blog/product-json-ld-offer-audit) |
 | [Marketplace Product Data APIs: Auth Gates vs. Catalog Feeds](playbooks/web-scraping/marketplace-product-data-apis-authorization-scoped.md) | [Read on botslave.com](https://botslave.com/blog/marketplace-product-data-apis-authorization-scoped) |
 | [Shopee Security Headers: TLS, Tokens & Bot Detection](playbooks/web-scraping/shopee-security-headers-tls-tokens-bot-detection.md) | [Read on botslave.com](https://botslave.com/blog/shopee-security-headers-tls-tokens-bot-detection) |
 | [Web Scraping Services for Ecommerce: Costs and Providers](playbooks/web-scraping/web-scraping-services-for-ecommerce.md) | [Read on botslave.com](https://botslave.com/blog/web-scraping-services-for-ecommerce) |
