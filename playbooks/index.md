@@ -32,6 +32,8 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 ## business-automation
 
 - [Approval Routing: Who May Approve, and What to Do When Nobody Can](business-automation/approval-routing-eligibility-delegation.md) — [Source](https://botslave.com/blog/approval-routing-eligibility-delegation)
+- [When the System Has No API: Integration, File Exchange or UI Automation](business-automation/automating-system-with-no-api.md) — [Source](https://botslave.com/blog/automating-system-with-no-api)
+- [Automation Handover: Who Owns and Maintains It After Launch](business-automation/automation-handover-ownership-acceptance.md) — [Source](https://botslave.com/blog/automation-handover-ownership-acceptance)
 - [Business Automation Go-Live: Shadow Run, Failure Drills, First-Batch Reconciliation](business-automation/business-automation-go-live-shadow-run.md) — [Source](https://botslave.com/blog/business-automation-go-live-shadow-run)
 - [Business Automation at Peak Volume: Backlog, Priority and What It Drops First](business-automation/business-automation-peak-volume-backlog-control.md) — [Source](https://botslave.com/blog/business-automation-peak-volume-backlog-control)
 - [Business Automation Rollback Plan: Change Control First](business-automation/business-automation-rollback-change-control.md) — [Source](https://botslave.com/blog/business-automation-rollback-change-control)
