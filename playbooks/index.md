@@ -51,6 +51,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 
 ## data-pipelines
 
+- [Backfill a Corrected Data Feed Without Double Counting](data-pipelines/corrected-feed-backfill-restatement.md) — [Source](https://botslave.com/blog/corrected-feed-backfill-restatement)
 - [Crawl Job Overlap: Concurrency Control and Idempotent Writes](data-pipelines/crawl-job-overlap-concurrency-idempotent-writes.md) — [Source](https://botslave.com/blog/crawl-job-overlap-concurrency-idempotent-writes)
 - [CVE Remediation Data Pipeline: From Feeds to Asset-Matched Queue](data-pipelines/cve-remediation-data-pipeline-feed-asset-matching.md) — [Source](https://botslave.com/blog/cve-remediation-data-pipeline-feed-asset-matching)
 - [The Watermark Gap: Records That Fall Between Two Runs](data-pipelines/daily-sync-watermark-gap.md) — [Source](https://botslave.com/blog/daily-sync-watermark-gap)
@@ -59,6 +60,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [Deleted Upstream, Still Live Downstream: Proving a Product Was Retired](data-pipelines/deleted-upstream-still-live-downstream.md) — [Source](https://botslave.com/blog/deleted-upstream-still-live-downstream)
 - [5 Event-Driven Data Pipeline Failure Modes (and How to Fix Them)](data-pipelines/event-driven-pipeline-failure-modes.md) — [Source](https://botslave.com/blog/event-driven-pipeline-failure-modes)
 - [Field-Level Freshness Contracts for Crawled Data](data-pipelines/field-level-freshness-contracts-crawled-data.md) — [Source](https://botslave.com/blog/field-level-freshness-contracts-crawled-data)
+- [Product Data Delivery Reconciliation: Check Files Before Import](data-pipelines/product-data-delivery-reconciliation.md) — [Source](https://botslave.com/blog/product-data-delivery-reconciliation)
 - [Product Data Quality Monitoring: Detect Missing, Stale and Incorrect Records](data-pipelines/product-data-quality-monitoring.md) — [Source](https://botslave.com/blog/product-data-quality-monitoring)
 - [Which Store Data Is Worth Piping Into Your Email Platform, and What to Do With It Once It's There](data-pipelines/store-data-email-platform.md) — [Source](https://botslave.com/blog/store-data-email-platform)
 - [Two-Way Sync Conflicts: Decide Which System Owns Each Field](data-pipelines/two-way-sync-field-authority-conflicts.md) — [Source](https://botslave.com/blog/two-way-sync-field-authority-conflicts)
