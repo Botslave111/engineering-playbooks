@@ -14,6 +14,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [AI Agent Model Deprecation: Regression-Test Data Extraction](playbooks/ai-agents/ai-agent-model-deprecation-regression-pack.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-model-deprecation-regression-pack) |
 | [When Agents Outgrow Git: What Anthropic's Scion Migration Teaches Small Automation Teams](playbooks/ai-agents/agents-outgrow-git-anthropic-scion-lessons.md) | [Read on botslave.com](https://botslave.com/blog/agents-outgrow-git-anthropic-scion-lessons) |
 | [Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract](playbooks/ai-agents/ai-agent-tool-contract-change-reacceptance.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-tool-contract-change-reacceptance) |
 | [AI Document Extraction Accuracy: A Buyer's Acceptance Test](playbooks/ai-agents/ai-document-extraction-accuracy-test.md) | [Read on botslave.com](https://botslave.com/blog/ai-document-extraction-accuracy-test) |
@@ -24,7 +25,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 | [AI Agent Cost per Run: A Step Limit Is Not a Spend Limit](playbooks/ai-agents/ai-agent-cost-per-run-step-limit.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-cost-per-run-step-limit) |
 | [AI Agent Audit Trail: Prove What the Agent Did and Who Approved It](playbooks/ai-agents/ai-agent-audit-trail.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-audit-trail) |
 | [AI Agent Least Privilege: Scoped Credentials for Portal Access](playbooks/ai-agents/ai-agent-least-privilege-scoped-credentials.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-least-privilege-scoped-credentials) |
-| [CVE Remediation Agents: Prove the Patch Fixed the CVE Before You Merge](playbooks/ai-agents/cve-remediation-agent-patch-verification.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-agent-patch-verification) |
+| [AI Security Patch Verification: Proving Vulnerability Fixes Before Merge](playbooks/ai-agents/cve-remediation-agent-patch-verification.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-agent-patch-verification) |
 | [How to Test AI Agents for Prompt Injection Before Tool Access](playbooks/ai-agents/ai-agent-prompt-injection-acceptance-test.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test) |
 | [Rule, Parser or LLM: Choosing the Route for a Repeated Data Task](playbooks/ai-agents/rule-parser-or-llm-data-task-route.md) | [Read on botslave.com](https://botslave.com/blog/rule-parser-or-llm-data-task-route) |
 | [Custom AI Agent Development Services: Cost and Process Guide](playbooks/ai-agents/custom-ai-agent-development-services.md) | [Read on botslave.com](https://botslave.com/blog/custom-ai-agent-development-services) |
@@ -35,6 +36,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Diagnosing and Handling DataDome Interstitial and Block Responses in Web Scraping](playbooks/business-automation/diagnosing-handling-datadome-interstitial-block-responses-web-scraping.md) | [Read on botslave.com](https://botslave.com/blog/diagnosing-handling-datadome-interstitial-block-responses-web-scraping) |
 | [When the System Has No API: Integration, File Exchange or UI Automation](playbooks/business-automation/automating-system-with-no-api.md) | [Read on botslave.com](https://botslave.com/blog/automating-system-with-no-api) |
 | [Business Automation Rollback Plan: Change Control First](playbooks/business-automation/business-automation-rollback-change-control.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-rollback-change-control) |
 | [Botslave LeadOps: Scoring US Clinic Leads from Public Data](playbooks/business-automation/leadops-autopilot-clinic-lead-scoring.md) | [Read on botslave.com](https://botslave.com/blog/leadops-autopilot-clinic-lead-scoring) |
@@ -49,12 +51,14 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 | [Dark Software Factories: What Runs Lights-Out and What Breaks Without a Human in the Loop](playbooks/business-automation/dark-software-factories-lights-out.md) | [Read on botslave.com](https://botslave.com/blog/dark-software-factories-lights-out) |
 | [Supplier Price List Automation: Validate Before the Catalog Update](playbooks/business-automation/supplier-price-list-automation-ingestion-controls.md) | [Read on botslave.com](https://botslave.com/blog/supplier-price-list-automation-ingestion-controls) |
 | [Package Remediation Workflow: Automate Safe Upgrades](playbooks/business-automation/package-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/package-remediation-workflow-automation) |
-| [CVE Remediation Workflow Automation: From Scanner Output to Verified Closure](playbooks/business-automation/cve-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-workflow-automation) |
+| [Security Scanner Triage to Verified Closure: Vulnerability Workflow Automation](playbooks/business-automation/cve-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-workflow-automation) |
 
 ### Data Pipelines & API Reliability
 
 | Playbook | Full Research |
 |---|---|
+| [Backfill a Corrected Data Feed Without Double Counting](playbooks/data-pipelines/corrected-feed-backfill-restatement.md) | [Read on botslave.com](https://botslave.com/blog/corrected-feed-backfill-restatement) |
+| [CVE Remediation Data Pipeline: From Feeds to Asset-Matched Queue](playbooks/data-pipelines/cve-remediation-data-pipeline-feed-asset-matching.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-data-pipeline-feed-asset-matching) |
 | [The Watermark Gap: Records That Fall Between Two Runs](playbooks/data-pipelines/daily-sync-watermark-gap.md) | [Read on botslave.com](https://botslave.com/blog/daily-sync-watermark-gap) |
 | [Which Store Data Is Worth Piping Into Your Email Platform, and What to Do With It Once It's There](playbooks/data-pipelines/store-data-email-platform.md) | [Read on botslave.com](https://botslave.com/blog/store-data-email-platform) |
 | [Data Quality Assessment: Null Values Detection Methods in Production Data Pipelines](playbooks/data-pipelines/data-quality-assessment-null-values-detection-methods.md) | [Read on botslave.com](https://botslave.com/blog/data-quality-assessment-null-values-detection-methods) |
@@ -72,7 +76,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 | [Product JSON-LD: Audit the Offer Before You Trust It](playbooks/web-scraping/product-json-ld-offer-audit.md) | [Read on botslave.com](https://botslave.com/blog/product-json-ld-offer-audit) |
 | [Marketplace Product Data APIs: Auth Gates vs. Catalog Feeds](playbooks/web-scraping/marketplace-product-data-apis-authorization-scoped.md) | [Read on botslave.com](https://botslave.com/blog/marketplace-product-data-apis-authorization-scoped) |
 | [Shopee Security Headers: TLS, Tokens & Bot Detection](playbooks/web-scraping/shopee-security-headers-tls-tokens-bot-detection.md) | [Read on botslave.com](https://botslave.com/blog/shopee-security-headers-tls-tokens-bot-detection) |
-| [Web Scraping Services for Ecommerce: Costs and Providers](playbooks/web-scraping/web-scraping-services-for-ecommerce.md) | [Read on botslave.com](https://botslave.com/blog/web-scraping-services-for-ecommerce) |
+| [Ecommerce Web Scraping & Price Scraper Services: Costs, SLAs & Providers](playbooks/web-scraping/web-scraping-services-for-ecommerce.md) | [Read on botslave.com](https://botslave.com/blog/web-scraping-services-for-ecommerce) |
 | [JA4 TLS Fingerprinting in Web Scraping: Diagnosing ClientHello Mismatches, JA4 Signals, and Pre-HTTP WAF Blocks](playbooks/web-scraping/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics.md) | [Read on botslave.com](https://botslave.com/blog/ja4-tls-fingerprinting-web-scraping-clienthello-diagnostics) |
 | [Evaluating Ecommerce Price Scraper Services: Geo-Localized Pricing, Variant Offers, and Freshness Acceptance](playbooks/web-scraping/ecommerce-price-scraper-services-geo-variants-freshness.md) | [Read on botslave.com](https://botslave.com/blog/ecommerce-price-scraper-services-geo-variants-freshness) |
 | [Same URL, Different Price: What Your Catalog Crawl Must Prove](playbooks/web-scraping/catalog-crawl-price-consistency-test.md) | [Read on botslave.com](https://botslave.com/blog/catalog-crawl-price-consistency-test) |
