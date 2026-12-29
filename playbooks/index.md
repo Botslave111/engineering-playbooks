@@ -28,6 +28,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [Designing AI Dashboards That Show Where an Answer Came From](ai-agents/designing-ai-dashboards-answer-provenance.md) — [Source](https://botslave.com/blog/designing-ai-dashboards-answer-provenance)
 - [Git for AI Agent Teams: Branching, Review and Provenance When Most Commits Aren't Human](ai-agents/git-for-ai-agent-teams.md) — [Source](https://botslave.com/blog/git-for-ai-agent-teams)
 - [Your Browser History Is a Dataset: Build a Local, Private Bookmark Brain with a Local LLM](ai-agents/local-llm-browser-history-bookmark-system.md) — [Source](https://botslave.com/blog/local-llm-browser-history-bookmark-system)
+- [Platform-Neutral Catalog Extraction Contracts and Schema Validation for Web Scraping](ai-agents/platform-neutral-catalog-extraction-contracts-schema-validation.md) — [Source](https://botslave.com/blog/platform-neutral-catalog-extraction-contracts-schema-validation)
 - [Rule, Parser or LLM: Choosing the Route for a Repeated Data Task](ai-agents/rule-parser-or-llm-data-task-route.md) — [Source](https://botslave.com/blog/rule-parser-or-llm-data-task-route)
 
 ## business-automation
