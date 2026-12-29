@@ -14,6 +14,9 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [AI Agent Approval Capacity: Size the Human Gate Before You Sign](playbooks/ai-agents/ai-agent-approval-capacity-reviewer-load.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-approval-capacity-reviewer-load) |
+| [Platform-Neutral Catalog Extraction Contracts and Schema Validation for Web Scraping](playbooks/ai-agents/platform-neutral-catalog-extraction-contracts-schema-validation.md) | [Read on botslave.com](https://botslave.com/blog/platform-neutral-catalog-extraction-contracts-schema-validation) |
+| [Designing AI Dashboards That Show Where an Answer Came From](playbooks/ai-agents/designing-ai-dashboards-answer-provenance.md) | [Read on botslave.com](https://botslave.com/blog/designing-ai-dashboards-answer-provenance) |
 | [AI Agent Model Deprecation: Regression-Test Data Extraction](playbooks/ai-agents/ai-agent-model-deprecation-regression-pack.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-model-deprecation-regression-pack) |
 | [When Agents Outgrow Git: What Anthropic's Scion Migration Teaches Small Automation Teams](playbooks/ai-agents/agents-outgrow-git-anthropic-scion-lessons.md) | [Read on botslave.com](https://botslave.com/blog/agents-outgrow-git-anthropic-scion-lessons) |
 | [Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract](playbooks/ai-agents/ai-agent-tool-contract-change-reacceptance.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-tool-contract-change-reacceptance) |
@@ -57,6 +60,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Crawl Job Overlap: Concurrency Control and Idempotent Writes](playbooks/data-pipelines/crawl-job-overlap-concurrency-idempotent-writes.md) | [Read on botslave.com](https://botslave.com/blog/crawl-job-overlap-concurrency-idempotent-writes) |
 | [Backfill a Corrected Data Feed Without Double Counting](playbooks/data-pipelines/corrected-feed-backfill-restatement.md) | [Read on botslave.com](https://botslave.com/blog/corrected-feed-backfill-restatement) |
 | [CVE Remediation Data Pipeline: From Feeds to Asset-Matched Queue](playbooks/data-pipelines/cve-remediation-data-pipeline-feed-asset-matching.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-data-pipeline-feed-asset-matching) |
 | [The Watermark Gap: Records That Fall Between Two Runs](playbooks/data-pipelines/daily-sync-watermark-gap.md) | [Read on botslave.com](https://botslave.com/blog/daily-sync-watermark-gap) |
@@ -82,7 +86,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 | [Same URL, Different Price: What Your Catalog Crawl Must Prove](playbooks/web-scraping/catalog-crawl-price-consistency-test.md) | [Read on botslave.com](https://botslave.com/blog/catalog-crawl-price-consistency-test) |
 | [Shared Egress IPs: Why Your Crawler Gets 429s and How to Prove It](playbooks/web-scraping/shared-egress-ip-crawler-429-attribution.md) | [Read on botslave.com](https://botslave.com/blog/shared-egress-ip-crawler-429-attribution) |
 | [Daily Product Data Refresh: What the Request Budget Actually Covers](playbooks/web-scraping/daily-product-data-refresh-request-budget.md) | [Read on botslave.com](https://botslave.com/blog/daily-product-data-refresh-request-budget) |
-| [Pre-Pilot Crawl Audit: Policy Text vs Observed Enforcement](playbooks/web-scraping/pre-pilot-crawl-permission-audit.md) | [Read on botslave.com](https://botslave.com/blog/pre-pilot-crawl-permission-audit) |
+| [Pre-Pilot Crawl Audit: robots.txt, Content-Signal & HTTP](playbooks/web-scraping/pre-pilot-crawl-permission-audit.md) | [Read on botslave.com](https://botslave.com/blog/pre-pilot-crawl-permission-audit) |
 | [Catalog Crawl Redirects: Identity, Coverage and Acceptance](playbooks/web-scraping/catalog-crawl-redirects-identity-coverage.md) | [Read on botslave.com](https://botslave.com/blog/catalog-crawl-redirects-identity-coverage) |
 | [Product Data Extraction Accuracy: Field-Level Test Plan](playbooks/web-scraping/product-data-extraction-accuracy-test.md) | [Read on botslave.com](https://botslave.com/blog/product-data-extraction-accuracy-test) |
 | [Why Your Crawler Returns 200 and Still Loses Data: A Buyer's Acceptance Checklist](playbooks/web-scraping/crawler-silent-data-loss-acceptance-checklist.md) | [Read on botslave.com](https://botslave.com/blog/crawler-silent-data-loss-acceptance-checklist) |
