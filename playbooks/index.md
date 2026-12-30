@@ -55,6 +55,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 
 ## data-pipelines
 
+- [Collecting Tripadvisor Property and Review Assets Without Silent Schema Drift](data-pipelines/collecting-tripadvisor-property-and-review-assets-without-silent-schema-drift.md) — [Source](https://botslave.com/blog/collecting-tripadvisor-property-and-review-assets-without-silent-schema-drift)
 - [Backfill a Corrected Data Feed Without Double Counting](data-pipelines/corrected-feed-backfill-restatement.md) — [Source](https://botslave.com/blog/corrected-feed-backfill-restatement)
 - [Crawl Job Overlap: Concurrency Control and Idempotent Writes](data-pipelines/crawl-job-overlap-concurrency-idempotent-writes.md) — [Source](https://botslave.com/blog/crawl-job-overlap-concurrency-idempotent-writes)
 - [CVE Remediation Data Pipeline: From Feeds to Asset-Matched Queue](data-pipelines/cve-remediation-data-pipeline-feed-asset-matching.md) — [Source](https://botslave.com/blog/cve-remediation-data-pipeline-feed-asset-matching)
