@@ -74,6 +74,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 
 ## web-scraping
 
+- [Blocked Crawl Triage: Classify the Response Before You Buy a Fix](web-scraping/blocked-crawl-triage-response-classification.md) — [Source](https://botslave.com/blog/blocked-crawl-triage-response-classification)
 - [Same URL, Different Price: What Your Catalog Crawl Must Prove](web-scraping/catalog-crawl-price-consistency-test.md) — [Source](https://botslave.com/blog/catalog-crawl-price-consistency-test)
 - [Catalog Crawl Redirects: Identity, Coverage and Acceptance](web-scraping/catalog-crawl-redirects-identity-coverage.md) — [Source](https://botslave.com/blog/catalog-crawl-redirects-identity-coverage)
 - [Why Your Crawler Returns 200 and Still Loses Data: A Buyer's Acceptance Checklist](web-scraping/crawler-silent-data-loss-acceptance-checklist.md) — [Source](https://botslave.com/blog/crawler-silent-data-loss-acceptance-checklist)
