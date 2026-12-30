@@ -39,6 +39,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Diagnosing curl Stealth and TLS Fingerprint Mismatches in B2B Web Scraping](playbooks/business-automation/diagnosing-curl-stealth-tls-fingerprint-mismatches-b2b-web-scraping.md) | [Read on botslave.com](https://botslave.com/blog/diagnosing-curl-stealth-tls-fingerprint-mismatches-b2b-web-scraping) |
+| [Boekwinkeltjes Secondhand Book Catalog Extraction: Scoping Contracts, Schema Rules, and Fallbacks](playbooks/business-automation/boekwinkeltjes-secondhand-book-catalog-extraction-contracts-fallbacks.md) | [Read on botslave.com](https://botslave.com/blog/boekwinkeltjes-secondhand-book-catalog-extraction-contracts-fallbacks) |
 | [Diagnosing and Handling DataDome Interstitial and Block Responses in Web Scraping](playbooks/business-automation/diagnosing-handling-datadome-interstitial-block-responses-web-scraping.md) | [Read on botslave.com](https://botslave.com/blog/diagnosing-handling-datadome-interstitial-block-responses-web-scraping) |
 | [When the System Has No API: Integration, File Exchange or UI Automation](playbooks/business-automation/automating-system-with-no-api.md) | [Read on botslave.com](https://botslave.com/blog/automating-system-with-no-api) |
 | [Business Automation Rollback Plan: Change Control First](playbooks/business-automation/business-automation-rollback-change-control.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-rollback-change-control) |
@@ -60,6 +62,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Webhook vs Polling: Prove a Feed Is Neither Lost nor Duplicated](playbooks/data-pipelines/webhook-vs-polling-data-feed-acceptance.md) | [Read on botslave.com](https://botslave.com/blog/webhook-vs-polling-data-feed-acceptance) |
+| [Collecting Tripadvisor Property and Review Assets Without Silent Schema Drift](playbooks/data-pipelines/collecting-tripadvisor-property-and-review-assets-without-silent-schema-drift.md) | [Read on botslave.com](https://botslave.com/blog/collecting-tripadvisor-property-and-review-assets-without-silent-schema-drift) |
 | [Crawl Job Overlap: Concurrency Control and Idempotent Writes](playbooks/data-pipelines/crawl-job-overlap-concurrency-idempotent-writes.md) | [Read on botslave.com](https://botslave.com/blog/crawl-job-overlap-concurrency-idempotent-writes) |
 | [Backfill a Corrected Data Feed Without Double Counting](playbooks/data-pipelines/corrected-feed-backfill-restatement.md) | [Read on botslave.com](https://botslave.com/blog/corrected-feed-backfill-restatement) |
 | [CVE Remediation Data Pipeline: From Feeds to Asset-Matched Queue](playbooks/data-pipelines/cve-remediation-data-pipeline-feed-asset-matching.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-data-pipeline-feed-asset-matching) |
