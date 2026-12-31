@@ -14,6 +14,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Boekwinkeltjes Secondhand Book Catalog Scraping: Quality Checks, Drift & Feasibility](playbooks/ai-agents/boekwinkeltjes-secondhand-book-catalog-quality-drift-feasibility.md) | [Read on botslave.com](https://botslave.com/blog/boekwinkeltjes-secondhand-book-catalog-quality-drift-feasibility) |
 | [AI Agent Approval Capacity: Size the Human Gate Before You Sign](playbooks/ai-agents/ai-agent-approval-capacity-reviewer-load.md) | [Read on botslave.com](https://botslave.com/blog/ai-agent-approval-capacity-reviewer-load) |
 | [Platform-Neutral Catalog Extraction Contracts and Schema Validation for Web Scraping](playbooks/ai-agents/platform-neutral-catalog-extraction-contracts-schema-validation.md) | [Read on botslave.com](https://botslave.com/blog/platform-neutral-catalog-extraction-contracts-schema-validation) |
 | [Designing AI Dashboards That Show Where an Answer Came From](playbooks/ai-agents/designing-ai-dashboards-answer-provenance.md) | [Read on botslave.com](https://botslave.com/blog/designing-ai-dashboards-answer-provenance) |
@@ -39,6 +40,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [What Drives the Cost of a Business Automation Project](playbooks/business-automation/business-automation-cost-drivers.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-cost-drivers) |
 | [Diagnosing curl Stealth and TLS Fingerprint Mismatches in B2B Web Scraping](playbooks/business-automation/diagnosing-curl-stealth-tls-fingerprint-mismatches-b2b-web-scraping.md) | [Read on botslave.com](https://botslave.com/blog/diagnosing-curl-stealth-tls-fingerprint-mismatches-b2b-web-scraping) |
 | [Boekwinkeltjes Secondhand Book Catalog Extraction: Scoping Contracts, Schema Rules, and Fallbacks](playbooks/business-automation/boekwinkeltjes-secondhand-book-catalog-extraction-contracts-fallbacks.md) | [Read on botslave.com](https://botslave.com/blog/boekwinkeltjes-secondhand-book-catalog-extraction-contracts-fallbacks) |
 | [Diagnosing and Handling DataDome Interstitial and Block Responses in Web Scraping](playbooks/business-automation/diagnosing-handling-datadome-interstitial-block-responses-web-scraping.md) | [Read on botslave.com](https://botslave.com/blog/diagnosing-handling-datadome-interstitial-block-responses-web-scraping) |
@@ -53,7 +55,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 | [Which Task to Automate First: An Intake Triage Scorecard](playbooks/business-automation/which-task-to-automate-first.md) | [Read on botslave.com](https://botslave.com/blog/which-task-to-automate-first) |
 | [Business Automation at Peak Volume: Backlog, Priority and What It Drops First](playbooks/business-automation/business-automation-peak-volume-backlog-control.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-peak-volume-backlog-control) |
 | [Re-Running a Workflow After an Outage: Which Steps Are Safe to Replay](playbooks/business-automation/rerun-workflow-after-outage-safe-steps.md) | [Read on botslave.com](https://botslave.com/blog/rerun-workflow-after-outage-safe-steps) |
-| [Dark Software Factories: What Runs Lights-Out and What Breaks Without a Human in the Loop](playbooks/business-automation/dark-software-factories-lights-out.md) | [Read on botslave.com](https://botslave.com/blog/dark-software-factories-lights-out) |
+| [Dark Software Factories: What Runs Lights-Out vs Breaks](playbooks/business-automation/dark-software-factories-lights-out.md) | [Read on botslave.com](https://botslave.com/blog/dark-software-factories-lights-out) |
 | [Supplier Price List Automation: Validate Before the Catalog Update](playbooks/business-automation/supplier-price-list-automation-ingestion-controls.md) | [Read on botslave.com](https://botslave.com/blog/supplier-price-list-automation-ingestion-controls) |
 | [Package Remediation Workflow: Automate Safe Upgrades](playbooks/business-automation/package-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/package-remediation-workflow-automation) |
 | [Security Scanner Triage to Verified Closure: Vulnerability Workflow Automation](playbooks/business-automation/cve-remediation-workflow-automation.md) | [Read on botslave.com](https://botslave.com/blog/cve-remediation-workflow-automation) |
@@ -62,6 +64,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Diagnosing Silent Web-Scraping Failures in Data Pipelines Without Duplicate Catalog Coverage](playbooks/data-pipelines/diagnosing-silent-web-scraping-failures-data-pipelines.md) | [Read on botslave.com](https://botslave.com/blog/diagnosing-silent-web-scraping-failures-data-pipelines) |
 | [Webhook vs Polling: Prove a Feed Is Neither Lost nor Duplicated](playbooks/data-pipelines/webhook-vs-polling-data-feed-acceptance.md) | [Read on botslave.com](https://botslave.com/blog/webhook-vs-polling-data-feed-acceptance) |
 | [Collecting Tripadvisor Property and Review Assets Without Silent Schema Drift](playbooks/data-pipelines/collecting-tripadvisor-property-and-review-assets-without-silent-schema-drift.md) | [Read on botslave.com](https://botslave.com/blog/collecting-tripadvisor-property-and-review-assets-without-silent-schema-drift) |
 | [Crawl Job Overlap: Concurrency Control and Idempotent Writes](playbooks/data-pipelines/crawl-job-overlap-concurrency-idempotent-writes.md) | [Read on botslave.com](https://botslave.com/blog/crawl-job-overlap-concurrency-idempotent-writes) |
@@ -81,6 +84,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Fetch vs Rendered Product Data: How to Audit Parity Gaps](playbooks/web-scraping/fetch-vs-rendered-product-data-parity.md) | [Read on botslave.com](https://botslave.com/blog/fetch-vs-rendered-product-data-parity) |
 | [Product JSON-LD: Audit the Offer Before You Trust It](playbooks/web-scraping/product-json-ld-offer-audit.md) | [Read on botslave.com](https://botslave.com/blog/product-json-ld-offer-audit) |
 | [Marketplace Product Data APIs: Auth Gates vs. Catalog Feeds](playbooks/web-scraping/marketplace-product-data-apis-authorization-scoped.md) | [Read on botslave.com](https://botslave.com/blog/marketplace-product-data-apis-authorization-scoped) |
 | [Shopee Security Headers: TLS, Tokens & Bot Detection](playbooks/web-scraping/shopee-security-headers-tls-tokens-bot-detection.md) | [Read on botslave.com](https://botslave.com/blog/shopee-security-headers-tls-tokens-bot-detection) |
