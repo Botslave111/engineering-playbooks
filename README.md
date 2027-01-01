@@ -40,6 +40,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Automation Handover: Who Owns and Maintains It After Launch](playbooks/business-automation/automation-handover-ownership-acceptance.md) | [Read on botslave.com](https://botslave.com/blog/automation-handover-ownership-acceptance) |
+| [Akamai Bot Manager BMP Signals in B2B Web Scraping Audits](playbooks/business-automation/akamai-bot-manager-bmp-signals-b2b-web-scraping-audits.md) | [Read on botslave.com](https://botslave.com/blog/akamai-bot-manager-bmp-signals-b2b-web-scraping-audits) |
 | [What Drives the Cost of a Business Automation Project](playbooks/business-automation/business-automation-cost-drivers.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-cost-drivers) |
 | [Diagnosing curl Stealth and TLS Fingerprint Mismatches in B2B Web Scraping](playbooks/business-automation/diagnosing-curl-stealth-tls-fingerprint-mismatches-b2b-web-scraping.md) | [Read on botslave.com](https://botslave.com/blog/diagnosing-curl-stealth-tls-fingerprint-mismatches-b2b-web-scraping) |
 | [Boekwinkeltjes Secondhand Book Catalog Extraction: Scoping Contracts, Schema Rules, and Fallbacks](playbooks/business-automation/boekwinkeltjes-secondhand-book-catalog-extraction-contracts-fallbacks.md) | [Read on botslave.com](https://botslave.com/blog/boekwinkeltjes-secondhand-book-catalog-extraction-contracts-fallbacks) |
@@ -47,7 +49,7 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 | [When the System Has No API: Integration, File Exchange or UI Automation](playbooks/business-automation/automating-system-with-no-api.md) | [Read on botslave.com](https://botslave.com/blog/automating-system-with-no-api) |
 | [Business Automation Rollback Plan: Change Control First](playbooks/business-automation/business-automation-rollback-change-control.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-rollback-change-control) |
 | [Botslave LeadOps: Scoring US Clinic Leads from Public Data](playbooks/business-automation/leadops-autopilot-clinic-lead-scoring.md) | [Read on botslave.com](https://botslave.com/blog/leadops-autopilot-clinic-lead-scoring) |
-| [Supplier Bank-Detail Change Automation: Verify Before the Vendor Master Changes](playbooks/business-automation/supplier-bank-detail-change-verification-automation.md) | [Read on botslave.com](https://botslave.com/blog/supplier-bank-detail-change-verification-automation) |
+| [Supplier Bank Change Verification: Gate Vendor Master Writes](playbooks/business-automation/supplier-bank-detail-change-verification-automation.md) | [Read on botslave.com](https://botslave.com/blog/supplier-bank-detail-change-verification-automation) |
 | [Business Automation Go-Live: Shadow Run, Failure Drills, First-Batch Reconciliation](playbooks/business-automation/business-automation-go-live-shadow-run.md) | [Read on botslave.com](https://botslave.com/blog/business-automation-go-live-shadow-run) |
 | [Approval Routing: Who May Approve, and What to Do When Nobody Can](playbooks/business-automation/approval-routing-eligibility-delegation.md) | [Read on botslave.com](https://botslave.com/blog/approval-routing-eligibility-delegation) |
 | [How to Validate Email Addresses Without Sending Mail: MX Records, Catch-Alls, SMTP Probing](playbooks/business-automation/email-validation-mx-catch-all-smtp-probing.md) | [Read on botslave.com](https://botslave.com/blog/email-validation-mx-catch-all-smtp-probing) |
@@ -84,6 +86,8 @@ Production checklists, anti-bot architecture notes, AI agent guardrails, and dat
 
 | Playbook | Full Research |
 |---|---|
+| [Crawler SSRF: URL Admission and Egress Checks Before You Buy](playbooks/web-scraping/crawler-ssrf-url-admission-egress-isolation.md) | [Read on botslave.com](https://botslave.com/blog/crawler-ssrf-url-admission-egress-isolation) |
+| [Handling HTTP 206 Partial Content and Stale Cache Responses in B2B Web Scraping Pipelines](playbooks/web-scraping/handling-http-206-partial-content-stale-cache-b2b-web-scraping-pipelines.md) | [Read on botslave.com](https://botslave.com/blog/handling-http-206-partial-content-stale-cache-b2b-web-scraping-pipelines) |
 | [Fetch vs Rendered Product Data: How to Audit Parity Gaps](playbooks/web-scraping/fetch-vs-rendered-product-data-parity.md) | [Read on botslave.com](https://botslave.com/blog/fetch-vs-rendered-product-data-parity) |
 | [Product JSON-LD: Audit the Offer Before You Trust It](playbooks/web-scraping/product-json-ld-offer-audit.md) | [Read on botslave.com](https://botslave.com/blog/product-json-ld-offer-audit) |
 | [Marketplace Product Data APIs: Auth Gates vs. Catalog Feeds](playbooks/web-scraping/marketplace-product-data-apis-authorization-scoped.md) | [Read on botslave.com](https://botslave.com/blog/marketplace-product-data-apis-authorization-scoped) |
