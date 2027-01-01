@@ -34,6 +34,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 
 ## business-automation
 
+- [Akamai Bot Manager BMP Signals in B2B Web Scraping Audits](business-automation/akamai-bot-manager-bmp-signals-b2b-web-scraping-audits.md) — [Source](https://botslave.com/blog/akamai-bot-manager-bmp-signals-b2b-web-scraping-audits)
 - [Approval Routing: Who May Approve, and What to Do When Nobody Can](business-automation/approval-routing-eligibility-delegation.md) — [Source](https://botslave.com/blog/approval-routing-eligibility-delegation)
 - [When the System Has No API: Integration, File Exchange or UI Automation](business-automation/automating-system-with-no-api.md) — [Source](https://botslave.com/blog/automating-system-with-no-api)
 - [Automation Handover: Who Owns and Maintains It After Launch](business-automation/automation-handover-ownership-acceptance.md) — [Source](https://botslave.com/blog/automation-handover-ownership-acceptance)
@@ -53,7 +54,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [Process Drift After Go-Live: Which Steps Still Reach the Automation](business-automation/process-drift-step-coverage-register.md) — [Source](https://botslave.com/blog/process-drift-step-coverage-register)
 - [Exception Queue Automation for Product Data: From Alert to Owner](business-automation/product-data-exception-queue-automation.md) — [Source](https://botslave.com/blog/product-data-exception-queue-automation)
 - [Re-Running a Workflow After an Outage: Which Steps Are Safe to Replay](business-automation/rerun-workflow-after-outage-safe-steps.md) — [Source](https://botslave.com/blog/rerun-workflow-after-outage-safe-steps)
-- [Supplier Bank-Detail Change Automation: Verify Before the Vendor Master Changes](business-automation/supplier-bank-detail-change-verification-automation.md) — [Source](https://botslave.com/blog/supplier-bank-detail-change-verification-automation)
+- [Supplier Bank Change Verification: Gate Vendor Master Writes](business-automation/supplier-bank-detail-change-verification-automation.md) — [Source](https://botslave.com/blog/supplier-bank-detail-change-verification-automation)
 - [Supplier Price List Automation: Validate Before the Catalog Update](business-automation/supplier-price-list-automation-ingestion-controls.md) — [Source](https://botslave.com/blog/supplier-price-list-automation-ingestion-controls)
 - [Which Task to Automate First: An Intake Triage Scorecard](business-automation/which-task-to-automate-first.md) — [Source](https://botslave.com/blog/which-task-to-automate-first)
 
