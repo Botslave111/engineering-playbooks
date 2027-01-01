@@ -19,6 +19,7 @@ Production architecture playbooks, anti-bot checklists, AI agent guardrails, and
 - [AI Agent Model Deprecation: Regression-Test Data Extraction](ai-agents/ai-agent-model-deprecation-regression-pack.md) — [Source](https://botslave.com/blog/ai-agent-model-deprecation-regression-pack)
 - [How to Test AI Agents for Prompt Injection Before Tool Access](ai-agents/ai-agent-prompt-injection-acceptance-test.md) — [Source](https://botslave.com/blog/ai-agent-prompt-injection-acceptance-test)
 - [Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract](ai-agents/ai-agent-tool-contract-change-reacceptance.md) — [Source](https://botslave.com/blog/ai-agent-tool-contract-change-reacceptance)
+- [AI Agent vs Manual Product Data: Cost per Usable Record](ai-agents/ai-agent-vs-manual-product-data-cost-per-usable-record.md) — [Source](https://botslave.com/blog/ai-agent-vs-manual-product-data-cost-per-usable-record)
 - [AI Document Extraction Accuracy: A Buyer's Acceptance Test](ai-agents/ai-document-extraction-accuracy-test.md) — [Source](https://botslave.com/blog/ai-document-extraction-accuracy-test)
 - [AI Workflow Prototype to Production: Designing the Data-to-UI Handoff for B2B Apps](ai-agents/ai-workflow-prototype-to-production-ui-data-handoff.md) — [Source](https://botslave.com/blog/ai-workflow-prototype-to-production-ui-data-handoff)
 - [Why Arc Browser Is Shutting Down (Deprecated): Sunset Dates & Migration Guide](ai-agents/arc-shutdown-browser-automation-lessons.md) — [Source](https://botslave.com/blog/arc-shutdown-browser-automation-lessons)
